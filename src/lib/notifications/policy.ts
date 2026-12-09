@@ -1,4 +1,4 @@
-export type NotificationType = 'comment' | 'assignment' | 'upload' | 'message' | 'test'
+export type NotificationType = 'comment' | 'assignment' | 'upload' | 'message' | 'enrolment' | 'test'
 
 export type NotificationPayload = {
   type: NotificationType
@@ -11,6 +11,7 @@ export type NotificationSettings = {
   comments_enabled: boolean
   assignments_enabled: boolean
   uploads_enabled: boolean
+  enrolments_enabled?: boolean
 }
 
 export function selectCommentRecipients(
@@ -48,6 +49,7 @@ export function isCategoryEnabled(
   settings: NotificationSettings | null,
   role: string,
 ) {
+  if (type === 'enrolment') return settings?.enrolments_enabled ?? true
   if (type === 'comment') return settings?.comments_enabled ?? true
   if (type === 'assignment') return settings?.assignments_enabled ?? true
   if (type === 'message') return true
@@ -93,6 +95,7 @@ export function nextQuietHoursEnd(
 }
 
 export function notificationUrl(type: Exclude<NotificationType, 'test'>, entityId?: string) {
+  if (type === 'enrolment') return entityId ? `/dashboard/classes/${entityId}` : '/dashboard/classes'
   if (type === 'message') return '/dashboard/chat'
   if (!entityId) return type === 'upload' ? '/dashboard/documents' : '/dashboard/workspace'
   const query = new URLSearchParams({
@@ -122,6 +125,7 @@ export function isTrustedPushEndpoint(value: string) {
 }
 
 export function notificationCopy(type: NotificationType, name?: string | null) {
+  if (type === 'enrolment') return 'A learner has joined a class you support'
   if (type === 'comment') return 'New comment on a document you follow'
   if (type === 'assignment') return 'A task has been assigned to you'
   if (type === 'upload') return 'A new document has been uploaded'
@@ -137,7 +141,7 @@ export function isSafeNotificationPayload(value: unknown): value is Notification
     && (payload.type === 'message'
       ? keys.length === 4 && typeof payload.name === 'string' && payload.name.trim().length > 0 && payload.name.length <= 160
       : keys.length === 3 && !('name' in payload))
-    && ['comment', 'assignment', 'upload', 'message', 'test'].includes(payload.type || '')
+    && ['comment', 'assignment', 'upload', 'message', 'enrolment', 'test'].includes(payload.type || '')
     && typeof payload.id === 'string'
     && payload.id.length > 0
     && typeof payload.url === 'string'

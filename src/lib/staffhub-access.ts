@@ -1,5 +1,10 @@
 const VOLUNTEER_ROLES = new Set(['volunteer', 'volunteer_senior', 'volunteer_lead'])
 
+export function canTeachingVolunteerAccessPath(pathname: string) {
+  return ['/dashboard/classes', '/dashboard/hub', '/dashboard/settings'].some(path => pathname === path || pathname.startsWith(`${path}/`))
+    || ['/api/push/public-key', '/api/push/subscriptions', '/api/push/test'].includes(pathname)
+}
+
 export function isObxOnlyVolunteerRole(
   role: string | null | undefined,
   email?: string | null,

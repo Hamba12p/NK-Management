@@ -1,4 +1,4 @@
-const allowedTypes = new Set(['comment', 'assignment', 'upload', 'message', 'test'])
+const allowedTypes = new Set(['comment', 'assignment', 'upload', 'message', 'enrolment', 'test'])
 
 function safePayload(value) {
   if (!value || typeof value !== 'object') return null
@@ -15,6 +15,7 @@ function safePayload(value) {
 }
 
 function bodyFor(type, name) {
+  if (type === 'enrolment') return 'A learner has joined a class you support'
   if (type === 'comment') return 'New comment on a document you follow'
   if (type === 'assignment') return 'A task has been assigned to you'
   if (type === 'upload') return 'A new document has been uploaded'

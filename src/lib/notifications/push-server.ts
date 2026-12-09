@@ -5,6 +5,7 @@ import {
   nextQuietHoursEnd,
   type NotificationPayload,
   type NotificationType,
+  isCategoryEnabled,
 } from '@/lib/notifications/policy'
 import { vapidConfiguration } from '@/lib/notifications/server'
 import { internAccessIsActive } from '@/lib/intern-access'
@@ -56,7 +57,7 @@ export async function dispatchPushNotification(admin: SupabaseClient, notificati
   const now = new Date()
   const [{ data: profile, error: profileError }, { data: settings, error: settingsError }] = await Promise.all([
     admin.from('profiles').select('role, access_starts_on, access_expires_at, intern_access_enabled').eq('id', notification.recipient_id).maybeSingle(),
-    admin.from('notification_settings').select('comments_enabled, assignments_enabled, uploads_enabled, quiet_hours_enabled, quiet_start, quiet_end, timezone').eq('user_id', notification.recipient_id).maybeSingle(),
+    admin.from('notification_settings').select('comments_enabled, assignments_enabled, uploads_enabled, enrolments_enabled, quiet_hours_enabled, quiet_start, quiet_end, timezone').eq('user_id', notification.recipient_id).maybeSingle(),
   ])
   if (profileError || settingsError) {
     throw new Error('Unable to load recipient notification settings')
@@ -85,13 +86,7 @@ export async function dispatchPushNotification(admin: SupabaseClient, notificati
     return 'inactive'
   }
 
-  const categoryEnabled = notification.type === 'message'
-    ? true
-    : notification.type === 'comment'
-    ? settings?.comments_enabled ?? true
-    : notification.type === 'assignment'
-      ? settings?.assignments_enabled ?? true
-      : settings?.uploads_enabled ?? ['admin', 'manager', 'dpo'].includes(profile.role)
+  const categoryEnabled = isCategoryEnabled(notification.type, settings, profile.role)
   if (!categoryEnabled) {
     await updateNotification(admin, notification.id, { push_delivered_at: now.toISOString() })
     return 'disabled'

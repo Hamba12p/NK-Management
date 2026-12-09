@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { Award, Clock, Users } from 'lucide-react'
+import TeachingRotation from '@/components/hub/TeachingRotation'
 import PageHeader from '@/components/PageHeader'
 import { createClient } from '@/lib/supabase/client'
 import { formatRole } from '@/lib/utils'
@@ -60,6 +61,7 @@ export default function VolunteersPage() {
       <Stat icon={Award} label="Volunteer leads" value={leadCount} />
       <Stat icon={Clock} label="Approved hours" value={totalHours.toFixed(1)} />
     </div>
+    <div className="mb-7"><TeachingRotation /></div>
     <div className="table-surface">
       <table className="w-full text-left text-sm">
         <thead className="bg-surface-muted text-muted"><tr><th className="p-4">Volunteer</th><th className="p-4">Tier</th><th className="p-4">Department</th><th className="p-4">Status</th><th className="p-4 text-right">Hours</th></tr></thead>

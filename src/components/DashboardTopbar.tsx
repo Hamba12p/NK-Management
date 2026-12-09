@@ -3,7 +3,7 @@ import { ArrowUpRight } from 'lucide-react'
 import GlobalSearch from '@/components/GlobalSearch'
 import NotificationCenter from '@/components/notifications/NotificationCenter'
 
-export default function DashboardTopbar({ profile }: { profile: { full_name?: string; role?: string } | null }) {
+export default function DashboardTopbar({ profile }: { profile: { full_name?: string; role?: string; teaching_only?: boolean } | null }) {
   const firstName = profile?.full_name?.split(' ')[0] || 'Team member'
 
   return (
@@ -13,11 +13,11 @@ export default function DashboardTopbar({ profile }: { profile: { full_name?: st
         <p className="mt-1 hidden text-sm text-muted md:block">Good to see you, {firstName}.</p>
       </div>
       <div className="flex items-center gap-3">
-        <div className="hidden md:block"><GlobalSearch /></div>
+        {!profile?.teaching_only && <div className="hidden md:block"><GlobalSearch /></div>}
         <NotificationCenter />
-        <Link href="/dashboard/workspace" className="btn-primary hidden !min-h-0 !rounded-lg !px-3 !py-2 md:inline-flex">
+        {!profile?.teaching_only && <Link href="/dashboard/workspace" className="btn-primary hidden !min-h-0 !rounded-lg !px-3 !py-2 md:inline-flex">
           Open workspace <ArrowUpRight size={16} />
-        </Link>
+        </Link>}
       </div>
     </header>
   )

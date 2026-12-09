@@ -1,0 +1,91 @@
+import { createRequire } from 'node:module'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { writeFileSync } from 'node:fs'
+const require=createRequire(join(tmpdir(),'nk-hub-browser-tools','package.json'))
+const { chromium }=require('playwright')
+const { default:AxeBuilder }=require('@axe-core/playwright')
+const browser=await chromium.launch({channel:'msedge',headless:true})
+const context=await browser.newContext({viewport:{width:1280,height:900}})
+const uid='92000000-0000-4000-8000-000000000001'
+function session(id){const expiry=Math.floor(Date.now()/1000)+3600;const token=[{alg:'HS256',typ:'JWT'},{sub:id,role:'authenticated',aud:'authenticated',exp:expiry},'local-test-only'].map(v=>Buffer.from(typeof v==='string'?v:JSON.stringify(v)).toString('base64url')).join('.');return {access_token:token,refresh_token:'local-test-only',token_type:'bearer',expires_in:3600,expires_at:expiry,user:{id,aud:'authenticated',role:'authenticated',email:'qa@example.invalid',app_metadata:{provider:'email'},user_metadata:{}}}}
+async function login(id){await context.clearCookies();await context.addCookies([{name:'sb-127-auth-token',value:'base64-'+Buffer.from(JSON.stringify(session(id))).toString('base64url'),domain:'127.0.0.1',path:'/',sameSite:'Lax'}])}
+await login(uid)
+const page=await context.newPage()
+process.on('uncaughtException',async error=>{console.error(error.message);console.error((await page.locator('body').innerText()).slice(-7000));await page.screenshot({path:'artifacts/hub-upgrade/browser-failure.png',fullPage:true});await browser.close();process.exit(1)})
+const errors=[]
+page.on('pageerror',error=>errors.push(error.message))
+await page.goto('http://127.0.0.1:3100/dashboard/classes')
+if(process.argv.includes('--inspect')){await page.waitForTimeout(5000);console.log(await page.locator('body').innerText());await page.screenshot({path:'artifacts/hub-upgrade/browser-inspect.png',fullPage:true});await browser.close();process.exit(0)}
+if(process.argv.includes('--review')){
+  const checks=[]
+  for(const [path,heading] of [['hub','Hub overview'],['volunteers','Volunteer Network']]){
+    await page.goto(`http://127.0.0.1:3100/dashboard/${path}`)
+    await page.getByRole('heading',{name:heading,exact:true}).waitFor({timeout:60000})
+    if(path==='volunteers')await page.getByRole('button',{name:'Suggest a fair rotation'}).waitFor()
+    for(const width of [320,375,768,1280]){
+      await page.setViewportSize({width,height:900});await page.evaluate(()=>scrollTo(0,0))
+      checks.push({path,width,overflow:await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)})
+      if(width===375)await page.screenshot({path:`artifacts/hub-upgrade/${path}-mobile.png`,fullPage:true})
+    }
+    const audit=await new AxeBuilder({page}).include('main').analyze()
+    checks.push({path,violations:audit.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length}))})
+  }
+  await login('92000000-0000-4000-8000-000000000002');await page.goto('http://127.0.0.1:3100/dashboard/classes');await page.getByRole('heading',{name:'My teaching sessions'}).waitFor();await page.screenshot({path:'artifacts/hub-upgrade/teacher-sessions-desktop.png',fullPage:true})
+  await page.getByRole('link',{name:'Session plan and roll-call'}).first().click();await page.getByRole('button',{name:'Mark all present'}).waitFor();await page.setViewportSize({width:375,height:812});await page.screenshot({path:'artifacts/hub-upgrade/teacher-roll-call-mobile.png',fullPage:true})
+  checks.push({teacherGuardianTextPresent:(await page.locator('main').innerText()).includes('Guardian contact'),errors})
+  writeFileSync('artifacts/hub-upgrade/browser-review-results.json',JSON.stringify(checks,null,2));console.log(JSON.stringify(checks,null,2));await browser.close();process.exit(0)
+}
+await page.getByRole('button',{name:'Create the first class'}).waitFor({timeout:60000})
+await page.screenshot({path:'artifacts/hub-upgrade/classes-empty-desktop.png',fullPage:true})
+await page.getByRole('button',{name:'Create the first class'}).click()
+await page.getByLabel(/^Curriculum/).selectOption({label:'Basic Computer Knowledge'})
+await page.getByLabel('Class name',{exact:true}).fill('QA Entry Cohort')
+await page.getByLabel('Start date',{exact:true}).fill('2027-01-04')
+await page.getByLabel(/^Lead instructor/).selectOption({label:'QA Teacher'})
+await page.getByLabel('QA Support',{exact:true}).check()
+await page.getByRole('button',{name:'Preview session calendar'}).click()
+await page.getByRole('heading',{name:'Review 15 sessions'}).waitFor()
+await page.setViewportSize({width:375,height:812})
+await page.screenshot({path:'artifacts/hub-upgrade/class-wizard-mobile.png',fullPage:true})
+const wizardOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)
+const wizardAxe=await new AxeBuilder({page}).include('main').analyze()
+await page.getByRole('button',{name:'Confirm and create draft'}).click()
+await page.getByRole('heading',{name:'Class overview'}).waitFor({timeout:60000})
+const classUrl=page.url()
+await page.getByLabel('Class status',{exact:false}).selectOption('open_for_enrolment')
+await page.getByText('Class status updated.',{exact:true}).waitFor()
+await page.goto('http://127.0.0.1:3100/dashboard/learners')
+await page.getByLabel('Full name',{exact:true}).fill('QA Learner')
+await page.getByLabel('Date of birth',{exact:false}).fill('2012-01-01')
+await page.getByRole('button',{name:'Save learner',exact:true}).click()
+await page.getByText('Learner details saved. Choose an open class to enrol.').waitFor()
+await page.getByRole('button',{name:/QA Learner/}).click()
+await page.getByLabel('Open class').selectOption({index:1})
+await page.getByRole('button',{name:'Enrol learner',exact:true}).click()
+await page.getByRole('button',{name:'Copy welcome message'}).waitFor()
+await page.screenshot({path:'artifacts/hub-upgrade/learner-enrolled-mobile.png',fullPage:true})
+const learnerAxe=await new AxeBuilder({page}).include('main').analyze()
+await page.goto(classUrl)
+await page.getByRole('heading',{name:'Class overview'}).waitFor()
+await page.getByRole('link',{name:'Session plan and roll-call'}).first().click()
+await page.getByRole('button',{name:'Mark all present'}).waitFor()
+await page.getByRole('button',{name:'Mark all present'}).click()
+await page.getByText('Attendance saved.',{exact:true}).waitFor()
+await page.getByLabel(/^Session task/).selectOption('completed')
+await page.getByText('Session task progress saved.').waitFor()
+await page.screenshot({path:'artifacts/hub-upgrade/roll-call-mobile.png',fullPage:true})
+const attendanceAxe=await new AxeBuilder({page}).include('main').analyze()
+await login('92000000-0000-4000-8000-000000000002')
+await page.goto('http://127.0.0.1:3100/dashboard')
+await page.getByRole('heading',{name:'My teaching sessions'}).waitFor({timeout:60000})
+const teacherLanding=page.url()
+await page.goto('http://127.0.0.1:3100/dashboard/learners')
+await page.waitForURL('**/dashboard/classes')
+await page.getByRole('heading',{name:'My teaching sessions'}).waitFor()
+const teacherDeniedDirectory=page.url().endsWith('/dashboard/classes')
+await page.setViewportSize({width:1280,height:900})
+await page.screenshot({path:'artifacts/hub-upgrade/teacher-sessions-desktop.png',fullPage:true})
+const results={evidence:'Local fixture HTTP adapter with real disposable PostgreSQL RLS/RPC; not hosted Supabase acceptance',wizardOverflow,teacherLanding,teacherDeniedDirectory,errors,axe:{wizard:wizardAxe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length})),learner:learnerAxe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length})),attendance:attendanceAxe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length}))}}
+writeFileSync('artifacts/hub-upgrade/browser-results.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results,null,2))
+await browser.close()

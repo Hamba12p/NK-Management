@@ -10,6 +10,7 @@ export type NotificationSettings = {
   comments_enabled: boolean
   assignments_enabled: boolean
   uploads_enabled: boolean
+  enrolments_enabled: boolean
   quiet_hours_enabled: boolean
   quiet_start: string
   quiet_end: string
@@ -19,6 +20,7 @@ export type NotificationSettings = {
 
 export const defaultNotificationSettings = (role: string): NotificationSettings => ({
   comments_enabled: true,
+  enrolments_enabled: true,
   assignments_enabled: true,
   uploads_enabled: ['admin', 'manager', 'dpo'].includes(role),
   quiet_hours_enabled: true,

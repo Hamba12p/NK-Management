@@ -1,4 +1,11 @@
 import test from 'node:test'
+
+test('enrolment push stays generic and respects the category switch', () => {
+  assert.equal(isCategoryEnabled('enrolment', null, 'manager'), true)
+  assert.equal(isCategoryEnabled('enrolment', { enrolments_enabled: false }, 'manager'), false)
+  assert.equal(isSafeNotificationPayload({ type: 'enrolment', id: 'notice', url: '/dashboard/classes/class-id' }), true)
+  assert.equal(isSafeNotificationPayload({ type: 'enrolment', id: 'notice', url: '/dashboard/classes/class-id', name: 'Learner' }), false)
+})
 import assert from 'node:assert/strict'
 import {
   canViewDocument,

@@ -3,7 +3,7 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { createServerClient } from '@supabase/ssr'
 import { internAccessIsActive, internHasStarted, internPasswordChangeIsDue } from '@/lib/intern-access'
-import { canVolunteerAccessApi, isObxOnlyVolunteerRole } from '@/lib/staffhub-access'
+import { canVolunteerAccessApi, isObxOnlyVolunteerRole, canTeachingVolunteerAccessPath } from '@/lib/staffhub-access'
 import { createNotificationAdminClient } from '@/lib/notifications/server'
 import { canUseChat } from '@/lib/chat/access'
 
@@ -112,10 +112,17 @@ export async function proxy(request: NextRequest) {
     }
   }
 
-  // Redirect authenticated users away from login page to dashboard
+  const representativeEmail = process.env.STAFFHUB_VOLUNTEER_REP_EMAIL
+  const obxOnlyVolunteer = isObxOnlyVolunteerRole(profile?.role, profile?.email, representativeEmail)
+  const teachingAccess = user && obxOnlyVolunteer
+    ? (await supabase.rpc('hub_teaching_access')).data === true
+    : false
+  const landing = obxOnlyVolunteer ? teachingAccess ? '/dashboard/classes' : '/obx' : '/dashboard'
+
+  // Redirect authenticated users to their permitted landing page.
   if (user && pathname === '/login') {
     return NextResponse.redirect(new URL(
-      isObxOnlyVolunteerRole(profile?.role, profile?.email) ? '/obx' : '/dashboard',
+      landing,
       request.url
     ))
   }
@@ -123,16 +130,14 @@ export async function proxy(request: NextRequest) {
   // Redirect authenticated users from root to dashboard
   if (user && pathname === '/') {
     return NextResponse.redirect(new URL(
-      isObxOnlyVolunteerRole(profile?.role, profile?.email) ? '/obx' : '/dashboard',
+      landing,
       request.url
     ))
   }
 
-  const representativeEmail = process.env.STAFFHUB_VOLUNTEER_REP_EMAIL
-  const obxOnlyVolunteer = isObxOnlyVolunteerRole(profile?.role, profile?.email, representativeEmail)
   if (user && obxOnlyVolunteer) {
-    if (isDashboardPath) return NextResponse.redirect(new URL('/obx', request.url))
-    if (isApiPath && !canVolunteerAccessApi(profile?.role, pathname, profile?.email, representativeEmail)) {
+    if (isDashboardPath && !(teachingAccess && canTeachingVolunteerAccessPath(pathname))) return NextResponse.redirect(new URL(landing, request.url))
+    if (isApiPath && !(teachingAccess && canTeachingVolunteerAccessPath(pathname)) && !canVolunteerAccessApi(profile?.role, pathname, profile?.email, representativeEmail)) {
       const denied = NextResponse.json({ error: 'Volunteer StaffHub accounts can access OBX only.' }, { status: 403 })
       response.cookies.getAll().forEach(cookie => denied.cookies.set(cookie.name, cookie.value, cookie))
       return denied
@@ -152,7 +157,7 @@ export async function proxy(request: NextRequest) {
     if (pathname === '/dashboard/classes' || pathname.startsWith('/dashboard/classes/')) {
       return ['admin', 'manager', 'volunteer', 'volunteer_senior', 'volunteer_lead']
     }
-    if (pathname === '/dashboard/learners') return ['admin', 'manager', 'dpo']
+    if (pathname === '/dashboard/learners' || pathname.startsWith('/dashboard/learners/')) return ['admin', 'manager', 'dpo']
     if (pathname === '/dashboard/hub') {
       return ['admin', 'manager', 'volunteer', 'volunteer_senior', 'volunteer_lead']
     }

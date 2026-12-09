@@ -17,7 +17,12 @@ type NavItem = { href: string; label: string; icon: HubIconName; adminOnly: bool
 
 const SIDEBAR_STORAGE_KEY = 'nk_sidebar_collapsed'
 
-const getNavItems = (role?: string, teamDirectoryEnabled = false): NavItem[] => {
+const getNavItems = (role?: string, teamDirectoryEnabled = false, teachingOnly = false): NavItem[] => {
+  if (teachingOnly) return [
+    { href: '/dashboard/classes', label: 'My sessions', icon: 'classes', adminOnly: false },
+    { href: '/dashboard/hub', label: 'Hub overview', icon: 'equipment', adminOnly: false },
+    { href: '/dashboard/settings', label: 'Settings', icon: 'settings', adminOnly: false },
+  ]
   const baseItems: NavItem[] = [
     { href: '/dashboard', label: 'Home', icon: 'home', adminOnly: false },
     { href: '/dashboard/documents', label: 'Documents', icon: 'documents', adminOnly: false },
@@ -123,7 +128,7 @@ function SidebarContent({ profile, pathname, collapsed = false, onNavigate }: { 
       </div>
 
       <nav className={`no-scrollbar flex-1 space-y-1 overflow-y-auto ${collapsed ? 'px-2 py-4' : 'p-4'}`}>
-        {[...getNavItems(profile?.role, profile?.intern_team_directory_enabled === true), ...(canUseChat(profile?.role, profile?.email, profile?.is_founder) ? [{ href: '/dashboard/chat', label: 'Chat', icon: 'messages' as HubIconName, adminOnly: false, chat: true }] : [])].map(({ href, label, icon, adminOnly, chat }) => {
+        {[...getNavItems(profile?.role, profile?.intern_team_directory_enabled === true, profile?.teaching_only === true), ...(!profile?.teaching_only && canUseChat(profile?.role, profile?.email, profile?.is_founder) ? [{ href: '/dashboard/chat', label: 'Chat', icon: 'messages' as HubIconName, adminOnly: false, chat: true }] : [])].map(({ href, label, icon, adminOnly, chat }) => {
           if (adminOnly && profile?.role !== 'admin') return null
           const isActive = pathname === href || (href !== '/dashboard' && pathname.startsWith(`${href}/`))
           return (

@@ -1,0 +1,66 @@
+BEGIN
+ table_name | relrowsecurity 
+------------+----------------
+(0 rows)
+
+ tablename |         policyname          |  cmd   |      roles      | qual | with_check 
+-----------+-----------------------------+--------+-----------------+------+------------
+ events    | events_read_authenticated   | SELECT | {authenticated} | true | 
+ profiles  | profiles_read_authenticated | SELECT | {authenticated} | true | 
+(2 rows)
+
+        proname        |                arguments                 | anon_execute | authenticated_execute | mentions_auth_uid 
+-----------------------+------------------------------------------+--------------+-----------------------+-------------------
+ archive_owned_content | p_resource_type text, p_resource_id uuid | t            | t                     | t
+ hub_user_role         |                                          | t            | t                     | t
+(2 rows)
+
+                              pg_get_functiondef                              
+------------------------------------------------------------------------------
+ CREATE OR REPLACE FUNCTION public.hub_user_role()                           +
+  RETURNS text                                                               +
+  LANGUAGE sql                                                               +
+  STABLE SECURITY DEFINER                                                    +
+  SET search_path TO 'public'                                                +
+ AS $function$\r                                                             +
+   select role from public.profiles where id = (select auth.uid())\r         +
+ $function$                                                                  +
+ 
+ CREATE OR REPLACE FUNCTION public.protect_profile_is_founder()              +
+  RETURNS trigger                                                            +
+  LANGUAGE plpgsql                                                           +
+  SET search_path TO ''                                                      +
+ AS $function$                                                               +
+ begin                                                                       +
+   if new.is_founder is distinct from old.is_founder                         +
+     and current_user not in ('service_role', 'postgres') then               +
+     raise exception 'Only trusted database operators can change is_founder';+
+   end if;                                                                   +
+   return new;                                                               +
+ end;                                                                        +
+ $function$                                                                  +
+ 
+(2 rows)
+
+         column_name         
+-----------------------------
+ id
+ full_name
+ role
+ avatar_url
+ created_at
+ updated_at
+ email
+ job_title
+ account_type
+ display_tag
+ display_color
+ access_expires_at
+ must_change_password
+ access_starts_on
+ intern_access_enabled
+ password_change_required_on
+ is_founder
+(17 rows)
+
+COMMIT

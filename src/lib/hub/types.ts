@@ -1,0 +1,17 @@
+export type Programme = { id: string; code: string; title: string; level: string; track: string | null; session_count: number; meeting_days: number[]; learners_per_computer: number; final_outcome: string; rhythm: string | null }
+export type Lesson = { id: string; programme_id: string; sequence: number; week_number: number; theme: string; title: string; content: string }
+export type HubClass = { id: string; name: string; description: string | null; status: string; programme_id: string | null; start_date: string | null; meeting_days: number[] | null; start_time: string | null; end_time: string | null; room: string; capacity: number | null; lead_instructor: string | null; design_tool: string | null }
+export type HubSession = { id: string; class_id: string; event_id: string; cycle_week: number; status: string; lesson_id: string | null; is_ad_hoc: boolean; cancellation_reason: string | null; rescheduled_from: string | null }
+export type HubEvent = { id: string; name: string; starts_at: string; ends_at: string; location: string | null }
+export type Assignment = { session_id: string; volunteer_profile_id: string; volunteer_name: string }
+export type Equipment = { id: string; name: string; status: string; is_computer: boolean }
+export type Enrolment = { id: string; learner_id: string; class_id: string; status: string; enrolled_on: string }
+export type Learner = { id: string; full_name: string }
+export type Registration = { learner_id: string; date_of_birth: string | null; contact_number: string | null; occupation: string | null; starting_skill: string; guardian_consent: boolean }
+export type Guardian = { learner_id: string; guardian_contact: string }
+export type Attendance = { session_id: string; learner_id: string; status: string }
+export type TaskProgress = { learner_id: string; class_id: string; lesson_id: string; status: string }
+export type Outcome = { learner_id: string; class_id: string; status: string; final_outcome: string | null }
+export type Volunteer = { id: string; name: string }
+export type HubData = { programmes: Programme[]; lessons: Lesson[]; classes: HubClass[]; sessions: HubSession[]; events: HubEvent[]; assignments: Assignment[]; support: Assignment[]; equipment: Equipment[]; volunteers: Volunteer[]; enrolments: Enrolment[]; learners: Learner[]; registrations: Registration[]; guardians: Guardian[]; attendance: Attendance[]; tasks: TaskProgress[]; outcomes: Outcome[] }
+export const emptyHubData: HubData = { programmes: [], lessons: [], classes: [], sessions: [], events: [], assignments: [], support: [], equipment: [], volunteers: [], enrolments: [], learners: [], registrations: [], guardians: [], attendance: [], tasks: [], outcomes: [] }

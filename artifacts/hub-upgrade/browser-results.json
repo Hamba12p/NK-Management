@@ -1,0 +1,12 @@
+{
+  "evidence": "Local fixture HTTP adapter with real disposable PostgreSQL RLS/RPC; not hosted Supabase acceptance",
+  "wizardOverflow": false,
+  "teacherLanding": "http://127.0.0.1:3100/dashboard/classes",
+  "teacherDeniedDirectory": true,
+  "errors": [],
+  "axe": {
+    "wizard": [],
+    "learner": [],
+    "attendance": []
+  }
+}

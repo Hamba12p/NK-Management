@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "assertion": "Two concurrent requests for one seat: exactly one enrolment commits; the other receives the capacity error.",
+  "outcomes": [
+    {
+      "code": 0,
+      "capacityRejected": false
+    },
+    {
+      "code": 3,
+      "capacityRejected": true
+    }
+  ]
+}

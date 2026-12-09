@@ -187,6 +187,7 @@ export default function NotificationSettings({ userId, role }: { userId: string;
         <SwitchRow title="Comments on my documents" description="Alert me when someone comments on a document I own or have commented on." checked={settings?.comments_enabled ?? true} disabled={saving} onChange={(checked) => void saveSetting({ comments_enabled: checked })} />
         <SwitchRow title="Tasks assigned to me" description="Alert me when a task is assigned to my account." checked={settings?.assignments_enabled ?? true} disabled={saving} onChange={(checked) => void saveSetting({ assignments_enabled: checked })} />
         {canReceiveUploads && <SwitchRow title="New documents uploaded" description="Alert me about uploads I am allowed to view." checked={settings?.uploads_enabled ?? false} disabled={saving} onChange={(checked) => void saveSetting({ uploads_enabled: checked })} />}
+        {['admin', 'manager', 'volunteer', 'volunteer_senior', 'volunteer_lead'].includes(role) && <SwitchRow title="Enrolments" description="Alert me when a learner joins a class I manage or teach." checked={settings?.enrolments_enabled ?? true} disabled={saving} onChange={(checked) => void saveSetting({ enrolments_enabled: checked })} />}
         <SwitchRow title="Quiet hours" description="Push is held between 21:00 and 07:00 Africa/Kampala. In-app alerts remain available." checked={settings?.quiet_hours_enabled ?? true} disabled={saving} onChange={(checked) => void saveSetting({ quiet_hours_enabled: checked })} />
       </div>
     </section>
