@@ -1,0 +1,23 @@
+{
+  "status": "complete locally",
+  "date": "2026-12-11",
+  "selectorsReplaced": 5,
+  "rolesVisuallyTested": ["admin", "volunteer"],
+  "viewports": [390, 768, 1280],
+  "categoryValuesUnchanged": true,
+  "keyboardFilteringAndDismissal": "PASS",
+  "darkTheme": "PASS",
+  "forcedColours": "captured and inspected",
+  "searchDialogAxeViolations": 0,
+  "existingSearchJourneys": "PASS",
+  "unitTestsPassed": 50,
+  "lintErrors": 0,
+  "existingLintWarnings": 14,
+  "typecheck": "PASS",
+  "productionBuild": "PASS",
+  "beforeScreenshots": 6,
+  "afterScreenshots": 10,
+  "migrations": [],
+  "hostedChanges": false,
+  "deployed": false
+}

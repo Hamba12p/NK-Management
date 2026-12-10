@@ -1,0 +1,55 @@
+[
+  {
+    "role": "admin",
+    "values": [
+      "all",
+      "home",
+      "documents",
+      "workspace",
+      "tasks",
+      "comments",
+      "attachments",
+      "meetings",
+      "announcements",
+      "chat",
+      "classes",
+      "sessions",
+      "curriculum",
+      "lessons",
+      "learners",
+      "equipment",
+      "hub",
+      "team",
+      "volunteers",
+      "onboarding",
+      "programmes",
+      "kpis",
+      "findings",
+      "risks",
+      "reports",
+      "analytics",
+      "processing",
+      "requests",
+      "incidents",
+      "activity",
+      "history",
+      "settings",
+      "notifications"
+    ],
+    "errors": []
+  },
+  {
+    "role": "volunteer",
+    "values": [
+      "all",
+      "classes",
+      "sessions",
+      "lessons",
+      "hub",
+      "onboarding",
+      "settings",
+      "notifications"
+    ],
+    "errors": []
+  }
+]

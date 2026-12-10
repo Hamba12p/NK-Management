@@ -1,0 +1,24 @@
+[
+  {
+    "role": "admin",
+    "viewports": 3,
+    "keyboard": "PASS",
+    "filtering": "PASS",
+    "nestedEscape": "PASS",
+    "darkTheme": "PASS",
+    "forcedColours": "captured",
+    "axeViolations": 0,
+    "errors": []
+  },
+  {
+    "role": "volunteer",
+    "viewports": 3,
+    "keyboard": "PASS",
+    "filtering": "PASS",
+    "nestedEscape": "PASS",
+    "darkTheme": "PASS",
+    "forcedColours": "captured",
+    "axeViolations": 0,
+    "errors": []
+  }
+]

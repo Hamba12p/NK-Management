@@ -4,7 +4,7 @@ import { once } from 'node:events'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 const mode=process.argv[2]||'journeys'
-if(!['journeys','baseline','after'].includes(mode))throw new Error('Unknown validation mode')
+if(!['journeys','baseline','after','selectors-before','selectors-after'].includes(mode))throw new Error('Unknown validation mode')
 const children=[]
 function start(file,args=[],options={}){const child=spawn(process.execPath,[file,...args],{windowsHide:true,stdio:'inherit',...options});children.push(child);return child}
 try{
@@ -24,7 +24,7 @@ try{
     await new Promise(resolve=>setTimeout(resolve,250))
   }
   if(!ready)throw new Error('Preview did not become ready')
-  const check=start(mode==='journeys'?'scripts/2027/check-search-browser.mjs':'scripts/2027/capture-search-routes.mjs',mode==='baseline'?['--resume']:mode==='after'?['--after']:[])
+  const check=start(mode.startsWith('selectors-')?'scripts/2027/check-search-selectors.mjs':mode==='journeys'?'scripts/2027/check-search-browser.mjs':'scripts/2027/capture-search-routes.mjs',mode==='selectors-before'?['--before']:mode==='baseline'?['--resume']:mode==='after'?['--after']:[])
   const [code]=await once(check,'exit')
   if(code!==0)throw new Error('Browser validation failed')
 }finally{

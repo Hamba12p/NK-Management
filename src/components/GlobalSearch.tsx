@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { ArrowRight, Loader2, Search, SlidersHorizontal, X } from 'lucide-react'
 import { createClient } from '@/lib/supabase/client'
+import ThemedSelect from '@/components/ThemedSelect'
 import { availableSearchCategories, defaultSearchFilters, findSearchPages, searchRecords, suggestSearchCategories, visibleSearchSources, type SearchContext, type SearchFilters, type SearchGroup } from '@/lib/application-search'
 
 export default function GlobalSearch({ context }: { context: SearchContext }) {
@@ -95,7 +96,7 @@ export default function GlobalSearch({ context }: { context: SearchContext }) {
       onClose={()=>{setOpen(false);setLoading(false);setGroups([]);returnFocus.current?.focus()}}
       onKeyDown={event=>{
         if(event.key!=='Tab')return
-        const controls=Array.from(event.currentTarget.querySelectorAll<HTMLElement>('a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),summary,[tabindex="0"]')).filter(element=>element.getClientRects().length>0)
+        const controls=Array.from(event.currentTarget.querySelectorAll<HTMLElement>('a[href],button:not(:disabled),input:not(:disabled),select:not(:disabled),summary,[tabindex="0"]')).filter(element=>element.tabIndex>=0 && element.getClientRects().length>0)
         const first=controls[0],last=controls.at(-1)
         if(event.shiftKey && document.activeElement===first){event.preventDefault();last?.focus()}
         else if(!event.shiftKey && document.activeElement===last){event.preventDefault();first?.focus()}
@@ -106,7 +107,7 @@ export default function GlobalSearch({ context }: { context: SearchContext }) {
           <div><h2 id="hub-search-title" className="serif-display text-2xl">Search the Hub</h2><p id="hub-search-help" className="mt-1 text-sm text-muted">Find pages, tools and records available to your account.</p></div>
           <button type="button" aria-label="Close search" onClick={closeSearch} className="grid min-h-11 min-w-11 place-items-center rounded-lg border border-border hover:bg-surface-muted"><X size={18}/></button>
         </div>
-        <div className="overflow-y-auto overscroll-contain p-4 sm:p-6">
+        <div className="hub-scrollbar overflow-y-auto overscroll-contain p-4 sm:p-6">
           <label htmlFor="hub-search-query" className="block text-sm font-semibold">Search words or record ID</label>
           <div className="global-search-shell mt-2 flex min-h-11 items-center gap-2 rounded-lg border border-border bg-surface-raised px-3">
             <Search size={18} className="shrink-0 text-accent" aria-hidden="true"/>
@@ -118,17 +119,23 @@ export default function GlobalSearch({ context }: { context: SearchContext }) {
           </div>
           {suggestions.length>0 && <div className="mt-3 flex flex-wrap items-center gap-2" aria-label="Suggested categories"><span className="text-xs text-muted">Suggested:</span>{suggestions.map(item=><button key={item.id} type="button" className="min-h-11 rounded-full border border-border px-3 text-sm text-accent hover:bg-surface-muted" onClick={()=>chooseCategory(item.id,true)}>{item.label}</button>)}</div>}
           <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-            <label className="text-sm font-semibold">Search in<select className="mt-1 min-h-11 w-full rounded-lg border border-border bg-surface-raised px-3" aria-label="Search in" value={filters.scope} onChange={event=>changeFilters({scope:event.target.value as SearchFilters['scope']})}><option value="all">Pages, tools and records</option><option value="pages">Pages and tools</option><option value="records">Records only</option></select></label>
-            <label className="text-sm font-semibold">Category<select className="mt-1 min-h-11 w-full rounded-lg border border-border bg-surface-raised px-3" aria-label="Category" value={filters.category} onChange={event=>chooseCategory(event.target.value)}><option value="all">All available categories</option>{[...new Set(categories.map(item=>item.section))].map(section=><optgroup key={section} label={section}>{categories.filter(item=>item.section===section).map(item=><option key={item.id} value={item.id}>{item.label}</option>)}</optgroup>)}</select></label>
+            <ThemedSelect label="Search in" value={filters.scope} onChange={value=>changeFilters({scope:value as SearchFilters['scope']})} options={[
+              {value:'all',label:'Pages, tools and records',description:'Find a destination or a saved item.'},
+              {value:'pages',label:'Pages and tools',description:'Jump straight to a part of the Hub.'},
+              {value:'records',label:'Records only',description:'Look through saved work and information.'},
+            ]}/>
+            <ThemedSelect label="Category" value={filters.category} onChange={chooseCategory} searchable options={[
+              {value:'all',label:'All available categories'},...categories.map(item=>({value:item.id,label:item.label,group:item.section})),
+            ]}/>
           </div>
           {selected && filters.scope!=='pages' && <details className="mt-3 rounded-lg border border-border bg-surface-raised p-3">
             <summary className="min-h-11 cursor-pointer content-center text-sm font-semibold text-accent"><SlidersHorizontal size={15} className="mr-2 inline" aria-hidden="true"/>Refine {selected.label.toLowerCase()}</summary>
             <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
-              {selected.statuses && <label className="text-sm">Status<select className="mt-1 min-h-11 w-full rounded border border-border px-3" aria-label="Status" value={filters.status} onChange={event=>changeFilters({status:event.target.value})}><option value="">Any status</option>{selected.statuses.map(status=><option key={status} value={status}>{status.replaceAll('_',' ')}</option>)}</select></label>}
-              {selected.facet && <label className="text-sm">{selected.facet.label}<select className="mt-1 min-h-11 w-full rounded border border-border px-3" aria-label={selected.facet.label} value={filters.facet} onChange={event=>changeFilters({facet:event.target.value})}><option value="">Any {selected.facet.label.toLowerCase()}</option>{selected.facet.values.map(value=><option key={value} value={value}>{value.replaceAll('_',' ')}</option>)}</select></label>}
+              {selected.statuses && <ThemedSelect label="Status" value={filters.status} onChange={status=>changeFilters({status})} options={[{value:'',label:'Any status'},...selected.statuses.map(value=>({value,label:value.replaceAll('_',' ')}))]}/>}
+              {selected.facet && <ThemedSelect label={selected.facet.label} value={filters.facet} onChange={facet=>changeFilters({facet})} options={[{value:'',label:`Any ${selected.facet.label.toLowerCase()}`},...selected.facet.values.map(value=>({value,label:value.replaceAll('_',' ')}))]}/>}
               {selected.date && <><p className="text-xs text-muted sm:col-span-2">Dates use {selected.date.replaceAll('_',' ')} in East Africa Time.</p><label className="text-sm">From date<input type="date" className="mt-1 min-h-11 w-full min-w-0 rounded border border-border px-3" value={filters.from} onChange={event=>changeFilters({from:event.target.value})}/></label><label className="text-sm">To date<input type="date" className="mt-1 min-h-11 w-full min-w-0 rounded border border-border px-3" value={filters.to} onChange={event=>changeFilters({to:event.target.value})}/></label></>}
               {selected.owner && <label className="flex min-h-11 items-center gap-3 text-sm"><input type="checkbox" checked={filters.mine} onChange={event=>changeFilters({mine:event.target.checked})}/>{selected.id==='tasks'?'Assigned to me':'My items'}</label>}
-              <label className="text-sm">Sort records<select className="mt-1 min-h-11 w-full rounded border border-border px-3" aria-label="Sort records" value={filters.sort} onChange={event=>changeFilters({sort:event.target.value as SearchFilters['sort']})}><option value="relevance">Best match on this page</option><option value="name">Name</option>{selected.date && <option value="newest">Newest first</option>}</select></label>
+              <ThemedSelect label="Sort records" value={filters.sort} onChange={sort=>changeFilters({sort:sort as SearchFilters['sort']})} options={[{value:'relevance',label:'Best match on this page'},{value:'name',label:'Name'},...(selected.date?[{value:'newest',label:'Newest first'}]:[])]}/>
             </div>
           </details>}
           <div className="mt-4 flex min-h-6 items-center justify-between gap-2 text-xs text-muted"><p role="status" aria-live="polite">{loading?<><Loader2 size={14} className="mr-1 inline animate-spin motion-reduce:animate-none"/>Searching records…</>:`${pages.length} page/tool matches · ${resultCount} record matches shown`}</p><button className="min-h-11 text-accent underline" type="button" onClick={()=>{setFilters(defaultSearchFilters);changeQuery('')}}>Reset search</button></div>
