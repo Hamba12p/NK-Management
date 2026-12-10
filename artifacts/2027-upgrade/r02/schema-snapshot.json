@@ -1,0 +1,9 @@
+{
+  "capturedAt": "2026-12-10T17:38:54.070Z",
+  "scope": "public and hub_private schemas plus signup trigger definition; no data; no grants",
+  "sha256": "eaa511a9669c05e28ffd2d0b4642c40380372d15849adcff8876f3c6a3a7f43e",
+  "location": "%LOCALAPPDATA%/NK-Management-tests/r02-public-schema.sql",
+  "excluded": [
+    "Hosted outbound HTTP webhook, including its arguments"
+  ]
+}

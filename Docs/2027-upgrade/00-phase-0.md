@@ -1,5 +1,7 @@
 # 2027 upgrade: Phase 0 audit and baseline
 
+Historical baseline. For the subsequently authorised non-visual R02 fix and Docker-free test path, see [R02 follow-up](02-r02-and-local-runtime.md). The full interface screenshot baseline remains incomplete.
+
 Audit date: 10 Dec 2026 (EAT). Branch: `release/2027-upgrade`.
 Application baseline: `3004d39a0928b6501e60df08fe27562749407aac`.
 

@@ -1,0 +1,67 @@
+{
+  "engine": "PostgREST 16.8 on native PostgreSQL 18",
+  "scope": "profiles/trigger RPC, all 8 schema roles; synthetic JWTs; no GoTrue Auth service or hosted mutations",
+  "results": [
+    {
+      "role": "admin",
+      "ownProfileRead": 200,
+      "roleChange": 200,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "manager",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "dpo",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer_senior",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer_lead",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "intern",
+      "ownProfileRead": 200,
+      "roleChange": 400,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "role": "board_advisor",
+      "ownProfileRead": 200,
+      "roleChange": 403,
+      "triggerRpc": 404,
+      "result": "PASS"
+    },
+    {
+      "anonymousProfileRead": 401,
+      "trustedServiceUpsert": 200,
+      "result": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "databases": {
+    "empty": "nk_r02_empty_mxhugxye",
+    "snapshot": "nk_r02_snapshot_mxhugxye"
+  },
+  "nativePostgres": "18.3",
+  "empty": {
+    "migrationFiles": 44,
+    "exception": "20261026115500: schema DDL only; named-person data repair omitted"
+  },
+  "snapshot": {
+    "source": "Read-only current hosted public and hub_private schemas; no data/grants/outbound webhook; test auth/storage primitives and local service grants"
+  }
+}

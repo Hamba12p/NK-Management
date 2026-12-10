@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { spawnSync } from 'node:child_process'
 
-const destination = 'artifacts/2027-upgrade/baseline'
+const destination = process.argv.includes('--r02') ? 'artifacts/2027-upgrade/r02' : 'artifacts/2027-upgrade/baseline'
 mkdirSync(destination, { recursive: true })
 const save = (name, value) => writeFileSync(join(destination, name), JSON.stringify(value, null, 2) + '\n')
 function walk(path) {
@@ -34,6 +34,9 @@ const query = `begin read only;
 set local statement_timeout = '20s';
 select jsonb_build_object(
   'migration_versions', (select jsonb_agg(version order by version) from supabase_migrations.schema_migrations),
+  'migration_records', (select jsonb_agg(jsonb_build_object('version',version,'name',name) order by version) from supabase_migrations.schema_migrations),
+  'hub_tables', (select jsonb_agg(jsonb_build_object('name',c.relname,'rls',c.relrowsecurity) order by c.relname) from pg_class c join pg_namespace n on n.oid=c.relnamespace where n.nspname='public' and c.relkind='r' and (c.relname like 'hub_%' or c.relname like 'learner_%' or c.relname in ('learners','equipment','volunteer_profiles'))),
+  'server_version', current_setting('server_version'),
   'profile_role_constraint', (select pg_get_constraintdef(oid) from pg_constraint where conrelid='public.profiles'::regclass and conname='profiles_role_check'),
   'role_enums', (select coalesce(jsonb_agg(jsonb_build_object('type',t.typname,'value',e.enumlabel)),'[]') from pg_type t join pg_enum e on e.enumtypid=t.oid join pg_namespace n on n.oid=t.typnamespace where n.nspname='public' and t.typname ilike '%role%'),
   'hub_role_helper', (select jsonb_build_object('exists',true,'definition',pg_get_functiondef(p.oid)) from pg_proc p join pg_namespace n on n.oid=p.pronamespace where n.nspname='public' and p.proname='hub_user_role' limit 1),
@@ -56,11 +59,13 @@ if (result.status !== 0) {
   console.log(`Linked audit: ${data.migration_versions.length} migrations; ${data.broad_policies.length} unconditional policies; counts and role metadata saved.`)
 }
 try {
-  const response = await fetch(new URL('/auth/v1/settings', apiUrl), {
-    headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY }, signal: AbortSignal.timeout(15000),
+  const settingsUrl = new URL('/auth/v1/settings', apiUrl)
+  settingsUrl.searchParams.set('audit', String(Date.now()))
+  const response = await fetch(settingsUrl, {
+    cache: 'no-store', headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY, 'Cache-Control': 'no-cache' }, signal: AbortSignal.timeout(15000),
   })
   const data = response.ok ? await response.json() : {}
-  save('hosted-signup-status.json', { status: response.status, disableSignup: data.disable_signup ?? null })
+  save('hosted-signup-status.json', { checkedAt: new Date().toISOString(), status: response.status, disableSignup: data.disable_signup ?? null, emailProviderEnabled: data.external?.email ?? null })
   console.log(`Hosted Auth settings: HTTP ${response.status}; disable_signup=${data.disable_signup ?? 'unverified'}.`)
 } catch {
   save('hosted-signup-status.json', { status: 'unavailable', disableSignup: null })

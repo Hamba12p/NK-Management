@@ -1,0 +1,328 @@
+{
+  "hub_counts": {
+    "classes": 0,
+    "learners": 0,
+    "sessions": 0,
+    "equipment": 0,
+    "working_equipment": 0
+  },
+  "hub_tables": [
+    {
+      "rls": true,
+      "name": "equipment"
+    },
+    {
+      "rls": true,
+      "name": "hub_class_rotation"
+    },
+    {
+      "rls": true,
+      "name": "hub_class_sessions"
+    },
+    {
+      "rls": true,
+      "name": "hub_classes"
+    },
+    {
+      "rls": true,
+      "name": "hub_curriculum"
+    },
+    {
+      "rls": true,
+      "name": "hub_enrolment_notes"
+    },
+    {
+      "rls": true,
+      "name": "hub_learner_registration"
+    },
+    {
+      "rls": true,
+      "name": "hub_lessons"
+    },
+    {
+      "rls": true,
+      "name": "hub_programmes"
+    },
+    {
+      "rls": true,
+      "name": "hub_session_assignments"
+    },
+    {
+      "rls": true,
+      "name": "hub_session_support"
+    },
+    {
+      "rls": true,
+      "name": "hub_task_progress"
+    },
+    {
+      "rls": true,
+      "name": "learner_attendance"
+    },
+    {
+      "rls": true,
+      "name": "learner_enrolments"
+    },
+    {
+      "rls": true,
+      "name": "learner_guardian_contacts"
+    },
+    {
+      "rls": true,
+      "name": "learner_progress"
+    },
+    {
+      "rls": true,
+      "name": "learners"
+    },
+    {
+      "rls": true,
+      "name": "volunteer_profiles"
+    }
+  ],
+  "role_enums": [],
+  "broad_policies": [
+    {
+      "table": "events",
+      "policy": "events_read_authenticated",
+      "command": "SELECT"
+    },
+    {
+      "table": "profiles",
+      "policy": "profiles_read_authenticated",
+      "command": "SELECT"
+    }
+  ],
+  "server_version": "17.6",
+  "hub_role_helper": {
+    "exists": true,
+    "definition": "CREATE OR REPLACE FUNCTION public.hub_user_role()\n RETURNS text\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\r\n  select role from public.profiles where id = (select auth.uid())\r\n$function$\n"
+  },
+  "migration_records": [
+    {
+      "name": "udada_hub",
+      "version": "20260811000000"
+    },
+    {
+      "name": "align_activity_log",
+      "version": "20260811000001"
+    },
+    {
+      "name": "recoverable_content_deletion",
+      "version": "20260811000002"
+    },
+    {
+      "name": "phase_1_foundations",
+      "version": "20260822203257"
+    },
+    {
+      "name": "phase_2_close_workflow_loops",
+      "version": "20260822203901"
+    },
+    {
+      "name": "phase_3_depth_and_compliance",
+      "version": "20260822204337"
+    },
+    {
+      "name": "profile_identity_and_attribution",
+      "version": "20260823000000"
+    },
+    {
+      "name": "fix_document_storage_read_policy",
+      "version": "20260823023433"
+    },
+    {
+      "name": "hub_class_scheduling",
+      "version": "20260901203747"
+    },
+    {
+      "name": "learner_attendance",
+      "version": "20260901203749"
+    },
+    {
+      "name": "hub_operations_depth",
+      "version": "20260901203752"
+    },
+    {
+      "name": "restrict_handle_new_user_execute",
+      "version": "20260902050557"
+    },
+    {
+      "name": "restrict_document_visibility",
+      "version": "20260922170751"
+    },
+    {
+      "name": "add_board_advisor_role",
+      "version": "20260922171213"
+    },
+    {
+      "name": "me_board_advisory",
+      "version": "20260922171215"
+    },
+    {
+      "name": "intern_access",
+      "version": "20261015120000"
+    },
+    {
+      "name": "obx_roster_and_auth_attempts",
+      "version": "20261017070238"
+    },
+    {
+      "name": "obx_progress_results_and_answers",
+      "version": "20261017070239"
+    },
+    {
+      "name": "obx_management_read_policies",
+      "version": "20261017070240"
+    },
+    {
+      "name": "allow_single_character_contributor_tags",
+      "version": "20261020181200"
+    },
+    {
+      "name": "task_attachments",
+      "version": "20261020230000"
+    },
+    {
+      "name": "task_completion_submissions",
+      "version": "20261021000000"
+    },
+    {
+      "name": "intern_access_start_date",
+      "version": "20261024122253"
+    },
+    {
+      "name": "obx_volunteer_phone_and_random_numbers",
+      "version": "20261024145000"
+    },
+    {
+      "name": "obx_open_registration",
+      "version": "20261026090000"
+    },
+    {
+      "name": "obx_staffhub_identity_and_flexible_registration",
+      "version": "20261026103300"
+    },
+    {
+      "name": "obx_legal_consent",
+      "version": "20261026105800"
+    },
+    {
+      "name": "obx_profile_link_schema",
+      "version": "20261026115500"
+    },
+    {
+      "name": "document_individual_assignments",
+      "version": "20261026140000"
+    },
+    {
+      "name": "staffhub_push_notifications",
+      "version": "20261026160000"
+    },
+    {
+      "name": "intern_manual_access_and_password_deadline",
+      "version": "20261028110000"
+    },
+    {
+      "name": "in_app_chat",
+      "version": "20261116130000"
+    },
+    {
+      "name": "chat_message_notifications",
+      "version": "20261116140000"
+    },
+    {
+      "name": "amina_chat_access",
+      "version": "20261116150000"
+    },
+    {
+      "name": "board_advisory_chat_access",
+      "version": "20261116160000"
+    },
+    {
+      "name": "team_chat",
+      "version": "20261117112900"
+    },
+    {
+      "name": "chat_message_attachments",
+      "version": "20261117120000"
+    },
+    {
+      "name": "founder_chat_access",
+      "version": "20261117130000"
+    },
+    {
+      "name": "intern_chat_access",
+      "version": "20261120100000"
+    },
+    {
+      "name": "document_access_requests",
+      "version": "20261128110000"
+    },
+    {
+      "name": "notification_resource_deep_links",
+      "version": "20261128120000"
+    },
+    {
+      "name": "hub_teaching_programmes",
+      "version": "20261209140433"
+    },
+    {
+      "name": "hub_enrolment_workflow",
+      "version": "20261209140436"
+    },
+    {
+      "name": "hub_teaching_rotation",
+      "version": "20261209140438"
+    }
+  ],
+  "migration_versions": [
+    "20260811000000",
+    "20260811000001",
+    "20260811000002",
+    "20260822203257",
+    "20260822203901",
+    "20260822204337",
+    "20260823000000",
+    "20260823023433",
+    "20260901203747",
+    "20260901203749",
+    "20260901203752",
+    "20260902050557",
+    "20260922170751",
+    "20260922171213",
+    "20260922171215",
+    "20261015120000",
+    "20261017070238",
+    "20261017070239",
+    "20261017070240",
+    "20261020181200",
+    "20261020230000",
+    "20261021000000",
+    "20261024122253",
+    "20261024145000",
+    "20261026090000",
+    "20261026103300",
+    "20261026105800",
+    "20261026115500",
+    "20261026140000",
+    "20261026160000",
+    "20261028110000",
+    "20261116130000",
+    "20261116140000",
+    "20261116150000",
+    "20261116160000",
+    "20261117112900",
+    "20261117120000",
+    "20261117130000",
+    "20261120100000",
+    "20261128110000",
+    "20261128120000",
+    "20261209140433",
+    "20261209140436",
+    "20261209140438"
+  ],
+  "unprotected_tables": [],
+  "profile_role_constraint": "CHECK ((role = ANY (ARRAY['admin'::text, 'manager'::text, 'dpo'::text, 'volunteer'::text, 'volunteer_senior'::text, 'volunteer_lead'::text, 'board_advisor'::text, 'intern'::text])))",
+  "signup_trusts_user_role": true
+}
