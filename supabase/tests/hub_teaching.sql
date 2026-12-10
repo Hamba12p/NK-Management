@@ -1,13 +1,13 @@
 \set ON_ERROR_STOP on
 begin;
-insert into auth.users(id,email,raw_user_meta_data) values
- ('91000000-0000-4000-8000-000000000001','hub-manager@example.invalid','{"full_name":"Hub Manager","role":"manager"}'),
- ('91000000-0000-4000-8000-000000000002','hub-admin@example.invalid','{"full_name":"Hub Admin","role":"admin"}'),
- ('91000000-0000-4000-8000-000000000003','hub-lead@example.invalid','{"full_name":"Hub Lead","role":"volunteer"}'),
- ('91000000-0000-4000-8000-000000000004','hub-support@example.invalid','{"full_name":"Hub Support","role":"volunteer_senior"}'),
- ('91000000-0000-4000-8000-000000000005','hub-other@example.invalid','{"full_name":"Hub Other","role":"volunteer"}'),
- ('91000000-0000-4000-8000-000000000006','hub-dpo@example.invalid','{"full_name":"Hub DPO","role":"dpo"}'),
- ('91000000-0000-4000-8000-000000000007','hub-intern@example.invalid','{"full_name":"Hub Intern","role":"intern"}');
+insert into auth.users(id,email,raw_user_meta_data,raw_app_meta_data) values
+ ('91000000-0000-4000-8000-000000000001','hub-manager@example.invalid','{"full_name":"Hub Manager","role":"manager"}','{"staffhub_role":"manager"}'),
+ ('91000000-0000-4000-8000-000000000002','hub-admin@example.invalid','{"full_name":"Hub Admin","role":"admin"}','{"staffhub_role":"admin"}'),
+ ('91000000-0000-4000-8000-000000000003','hub-lead@example.invalid','{"full_name":"Hub Lead","role":"volunteer"}','{"staffhub_role":"volunteer"}'),
+ ('91000000-0000-4000-8000-000000000004','hub-support@example.invalid','{"full_name":"Hub Support","role":"volunteer_senior"}','{"staffhub_role":"volunteer_senior"}'),
+ ('91000000-0000-4000-8000-000000000005','hub-other@example.invalid','{"full_name":"Hub Other","role":"volunteer"}','{"staffhub_role":"volunteer"}'),
+ ('91000000-0000-4000-8000-000000000006','hub-dpo@example.invalid','{"full_name":"Hub DPO","role":"dpo"}','{"staffhub_role":"dpo"}'),
+ ('91000000-0000-4000-8000-000000000007','hub-intern@example.invalid','{"full_name":"Hub Intern","role":"intern"}','{"staffhub_role":"intern"}');
 create temp table hub_test_ids(k text primary key,v uuid);
 grant all on hub_test_ids to authenticated;
 select set_config('request.jwt.claim.sub','91000000-0000-4000-8000-000000000001',true);

@@ -17,10 +17,10 @@ function mutate(query,uid){
  if(result.status!==0)throw new Error(result.stderr)
  return result.stdout.trim().split('\n').filter(Boolean).at(-1)
 }
-sql(`insert into auth.users(id,email,raw_user_meta_data) values
-('${manager}','qa-manager@example.invalid','{"full_name":"QA Manager","role":"manager"}'),
-('${teacher}','qa-teacher@example.invalid','{"full_name":"QA Teacher","role":"volunteer"}'),
-('${support}','qa-support@example.invalid','{"full_name":"QA Support","role":"volunteer_senior"}') on conflict do nothing;
+sql(`insert into auth.users(id,email,raw_user_meta_data,raw_app_meta_data) values
+('${manager}','qa-manager@example.invalid','{"full_name":"QA Manager","role":"manager"}','{"staffhub_role":"manager"}'),
+('${teacher}','qa-teacher@example.invalid','{"full_name":"QA Teacher","role":"volunteer"}','{"staffhub_role":"volunteer"}'),
+('${support}','qa-support@example.invalid','{"full_name":"QA Support","role":"volunteer_senior"}','{"staffhub_role":"volunteer_senior"}') on conflict do nothing;
 insert into public.equipment(asset_tag,name,status,is_computer,updated_by) select 'QA-PC-'||n,'Computer','working',true,'${manager}' from generate_series(1,3) n where not exists(select 1 from public.equipment where asset_tag='QA-PC-'||n);
 update public.notification_settings set banner_snoozed_until=now()+interval '30 days';`)
 const tables=new Set(['profiles','hub_programmes','hub_lessons','hub_classes','hub_class_sessions','hub_session_assignments','hub_session_support','equipment','volunteer_profiles','learner_enrolments','learners','learner_attendance','hub_task_progress','learner_progress','hub_learner_registration','learner_guardian_contacts','events','notifications','notification_settings','user_preferences','workspace_docs','volunteer_hours','announcements','activity_log'])

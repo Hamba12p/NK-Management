@@ -1,5 +1,6 @@
 import { randomBytes } from 'node:crypto'
 import { adminClient, addMonths, addWeeks, authUserForEmail, normaliseEmail, parseArgs, profileForEmail } from './lib/intern-admin.mjs'
+import { trustedAccountMetadata } from './lib/provision-user.mjs'
 
 const args = parseArgs(['email', 'name', 'start', 'weeks', 'months', 'show-password', 'no-expiry', 'password-change-on', 'use-env-password'])
 const email = normaliseEmail(args.email)
@@ -41,7 +42,7 @@ if (!args.apply) {
   const temporaryPassword = configuredPassword || randomBytes(32).toString('base64url')
   const { data: created, error: createError } = await supabase.auth.admin.createUser({
     email, password: temporaryPassword, email_confirm: true,
-    user_metadata: { full_name: name, role: 'intern', account_type: 'person' },
+    ...trustedAccountMetadata('intern', { full_name: name, account_type: 'person' }),
   })
   if (createError || !created.user) throw new Error(`Auth user creation failed: ${createError?.message || 'No user returned'}`)
 

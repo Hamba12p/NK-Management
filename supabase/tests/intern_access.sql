@@ -1,10 +1,10 @@
 \set ON_ERROR_STOP on
 -- Disposable local Supabase only. Run after the complete migration set.
 begin;
-insert into auth.users (id,email,raw_user_meta_data) values
-('10000000-0000-0000-0000-000000000101','intern-test@example.invalid','{"full_name":"Test Intern","role":"intern"}'),
-('10000000-0000-0000-0000-000000000102','dpo-test@example.invalid','{"full_name":"Test DPO","role":"dpo"}'),
-('10000000-0000-0000-0000-000000000103','manager-test@example.invalid','{"full_name":"Test Manager","role":"manager"}');
+insert into auth.users(id,email,raw_user_meta_data,raw_app_meta_data) values
+('10000000-0000-0000-0000-000000000101','intern-test@example.invalid','{"full_name":"Test Intern","role":"intern"}','{"staffhub_role":"intern"}'),
+('10000000-0000-0000-0000-000000000102','dpo-test@example.invalid','{"full_name":"Test DPO","role":"dpo"}','{"staffhub_role":"dpo"}'),
+('10000000-0000-0000-0000-000000000103','manager-test@example.invalid','{"full_name":"Test Manager","role":"manager"}','{"staffhub_role":"manager"}');
 update public.profiles set access_starts_on=(now() at time zone 'Africa/Nairobi')::date,access_expires_at=now()+interval '14 days',intern_access_enabled=true,must_change_password=false where id='10000000-0000-0000-0000-000000000101';
 
 insert into public.documents(id,name,file_path,file_size,mime_type,category,uploaded_by,visibility,intern_visible) values

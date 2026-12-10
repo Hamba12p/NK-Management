@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
+import { provisionUser } from './lib/provision-user.mjs'
 
 const required = ['NEXT_PUBLIC_SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY', 'NK_SHARED_INITIAL_PASSWORD', 'NK_MASTER_ADMIN_EMAIL', 'NK_MASTER_ADMIN_PASSWORD', 'NK_ME_BOARD_EMAIL', 'NK_ME_BOARD_PASSWORD']
 const missing = required.filter((name) => !process.env[name])
@@ -34,47 +35,8 @@ if (listError) throw listError
 const usersByEmail = new Map(existing.users.map((user) => [user.email?.toLowerCase(), user]))
 
 async function provision(member, password) {
-  const email = member.email.toLowerCase()
-  const canonicalUser = usersByEmail.get(email)
-  const legacyUser = member.legacyEmail ? usersByEmail.get(member.legacyEmail) : undefined
-  if (canonicalUser && legacyUser && canonicalUser.id !== legacyUser.id) {
-    throw new Error(`Cannot migrate ${member.legacyEmail}: ${email} is already assigned to a different account.`)
-  }
-  let user = canonicalUser || legacyUser
-  const metadata = {
-    full_name: member.name,
-    role: member.role,
-    job_title: member.jobTitle,
-    account_type: member.accountType,
-    display_tag: member.tag,
-    display_color: member.color,
-  }
-  if (user) {
-    // Idempotent reruns repair metadata/profiles. The dedicated board account
-    // also follows its configured password so the admin alias remains usable.
-    const update = { email, email_confirm: true, user_metadata: metadata }
-    if (member.board) update.password = password
-    const { data, error } = await supabase.auth.admin.updateUserById(user.id, update)
-    if (error) throw error
-    user = data.user
-  } else {
-    const { data, error } = await supabase.auth.admin.createUser({ email, password, email_confirm: true, user_metadata: metadata })
-    if (error || !data.user) throw error ?? new Error(`Could not create ${email}`)
-    user = data.user
-  }
-  const { error } = await supabase.from('profiles').upsert({
-    id: user.id,
-    full_name: member.name,
-    email,
-    role: member.role,
-    job_title: member.jobTitle,
-    account_type: member.accountType,
-    display_tag: member.tag,
-    display_color: member.color,
-    updated_at: new Date().toISOString(),
-  }, { onConflict: 'id' })
-  if (error) throw error
-  console.log(`Provisioned ${email}`)
+  await provisionUser(supabase, usersByEmail, member, password)
+  console.log(`Provisioned ${member.email.toLowerCase()}`)
 }
 
 if (process.env.NK_MASTER_ADMIN_EMAIL.toLowerCase() !== 'admin@the-nkfoundation.org') {
