@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "empty",
+    "result": "PASS",
+    "applications": 2,
+    "existingAccountsUnchanged": true,
+    "assertions": [
+      "10 untrusted role cases",
+      "8 trusted initial roles",
+      "presentation/default preservation",
+      "notification and volunteer defaults",
+      "metadata edits do not change canonical roles",
+      "unknown role fails closed",
+      "trigger is not a public RPC"
+    ]
+  },
+  {
+    "kind": "snapshot",
+    "result": "PASS",
+    "applications": 2,
+    "existingAccountsUnchanged": true,
+    "assertions": [
+      "10 untrusted role cases",
+      "8 trusted initial roles",
+      "presentation/default preservation",
+      "notification and volunteer defaults",
+      "metadata edits do not change canonical roles",
+      "unknown role fails closed",
+      "trigger is not a public RPC"
+    ]
+  }
+]

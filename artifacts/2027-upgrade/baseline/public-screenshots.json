@@ -1,0 +1,26 @@
+[
+  {
+    "path": "/login",
+    "width": 390,
+    "role": "anonymous",
+    "errors": [],
+    "overflow": false,
+    "evidence": "Local production build; isolated browser; external browser requests blocked; no login attempted."
+  },
+  {
+    "path": "/login",
+    "width": 768,
+    "role": "anonymous",
+    "errors": [],
+    "overflow": false,
+    "evidence": "Local production build; isolated browser; external browser requests blocked; no login attempted."
+  },
+  {
+    "path": "/login",
+    "width": 1280,
+    "role": "anonymous",
+    "errors": [],
+    "overflow": false,
+    "evidence": "Local production build; isolated browser; external browser requests blocked; no login attempted."
+  }
+]

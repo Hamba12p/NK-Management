@@ -1,0 +1,26 @@
+[
+  {
+    "file": "hub_teaching.sql",
+    "phase": "before",
+    "result": "PASS",
+    "error": null
+  },
+  {
+    "file": "hub_teaching.sql",
+    "phase": "after",
+    "result": "PASS",
+    "error": null
+  },
+  {
+    "file": "intern_access.sql",
+    "phase": "before",
+    "result": "FAIL",
+    "error": "ERROR:  Interns cannot change account access details\r"
+  },
+  {
+    "file": "intern_access.sql",
+    "phase": "after",
+    "result": "FAIL",
+    "error": "ERROR:  Interns cannot change account access details\r"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "kind": "empty",
+    "regression": "Reproduced: user-editable admin metadata creates an admin profile"
+  },
+  {
+    "kind": "snapshot",
+    "regression": "Reproduced: user-editable admin metadata creates an admin profile"
+  }
+]

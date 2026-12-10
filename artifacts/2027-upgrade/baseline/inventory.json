@@ -1,0 +1,383 @@
+{
+  "baseCommit": "3004d39a0928b6501e60df08fe27562749407aac",
+  "node": "v24.13.0",
+  "pages": [
+    {
+      "file": "src/app/access-ended/page.tsx",
+      "path": "/access-ended"
+    },
+    {
+      "file": "src/app/access-not-started/page.tsx",
+      "path": "/access-not-started"
+    },
+    {
+      "file": "src/app/change-password/page.tsx",
+      "path": "/change-password"
+    },
+    {
+      "file": "src/app/dashboard/activity-log/page.tsx",
+      "path": "/dashboard/activity-log"
+    },
+    {
+      "file": "src/app/dashboard/advanced/page.tsx",
+      "path": "/dashboard/advanced"
+    },
+    {
+      "file": "src/app/dashboard/analytics/page.tsx",
+      "path": "/dashboard/analytics"
+    },
+    {
+      "file": "src/app/dashboard/announcements/page.tsx",
+      "path": "/dashboard/announcements"
+    },
+    {
+      "file": "src/app/dashboard/chat/page.tsx",
+      "path": "/dashboard/chat"
+    },
+    {
+      "file": "src/app/dashboard/classes/page.tsx",
+      "path": "/dashboard/classes"
+    },
+    {
+      "file": "src/app/dashboard/classes/[sessionId]/attendance/page.tsx",
+      "path": "/dashboard/classes/[sessionId]/attendance"
+    },
+    {
+      "file": "src/app/dashboard/classes/[sessionId]/page.tsx",
+      "path": "/dashboard/classes/[sessionId]"
+    },
+    {
+      "file": "src/app/dashboard/documents/page.tsx",
+      "path": "/dashboard/documents"
+    },
+    {
+      "file": "src/app/dashboard/dpo/incidents/page.tsx",
+      "path": "/dashboard/dpo/incidents"
+    },
+    {
+      "file": "src/app/dashboard/dpo/register/page.tsx",
+      "path": "/dashboard/dpo/register"
+    },
+    {
+      "file": "src/app/dashboard/dpo/requests/page.tsx",
+      "path": "/dashboard/dpo/requests"
+    },
+    {
+      "file": "src/app/dashboard/hub/page.tsx",
+      "path": "/dashboard/hub"
+    },
+    {
+      "file": "src/app/dashboard/learners/completions/page.tsx",
+      "path": "/dashboard/learners/completions"
+    },
+    {
+      "file": "src/app/dashboard/learners/page.tsx",
+      "path": "/dashboard/learners"
+    },
+    {
+      "file": "src/app/dashboard/me/documents/[id]/page.tsx",
+      "path": "/dashboard/me/documents/[id]"
+    },
+    {
+      "file": "src/app/dashboard/me/findings/page.tsx",
+      "path": "/dashboard/me/findings"
+    },
+    {
+      "file": "src/app/dashboard/me/page.tsx",
+      "path": "/dashboard/me"
+    },
+    {
+      "file": "src/app/dashboard/me/programs/page.tsx",
+      "path": "/dashboard/me/programs"
+    },
+    {
+      "file": "src/app/dashboard/me/programs/[id]/page.tsx",
+      "path": "/dashboard/me/programs/[id]"
+    },
+    {
+      "file": "src/app/dashboard/me/reports/page.tsx",
+      "path": "/dashboard/me/reports"
+    },
+    {
+      "file": "src/app/dashboard/me/risks/page.tsx",
+      "path": "/dashboard/me/risks"
+    },
+    {
+      "file": "src/app/dashboard/meetings/page.tsx",
+      "path": "/dashboard/meetings"
+    },
+    {
+      "file": "src/app/dashboard/onboarding/page.tsx",
+      "path": "/dashboard/onboarding"
+    },
+    {
+      "file": "src/app/dashboard/page.tsx",
+      "path": "/dashboard"
+    },
+    {
+      "file": "src/app/dashboard/settings/page.tsx",
+      "path": "/dashboard/settings"
+    },
+    {
+      "file": "src/app/dashboard/team/page.tsx",
+      "path": "/dashboard/team"
+    },
+    {
+      "file": "src/app/dashboard/volunteer-hours/page.tsx",
+      "path": "/dashboard/volunteer-hours"
+    },
+    {
+      "file": "src/app/dashboard/volunteer-profile/page.tsx",
+      "path": "/dashboard/volunteer-profile"
+    },
+    {
+      "file": "src/app/dashboard/volunteers/page.tsx",
+      "path": "/dashboard/volunteers"
+    },
+    {
+      "file": "src/app/dashboard/workspace/page.tsx",
+      "path": "/dashboard/workspace"
+    },
+    {
+      "file": "src/app/login/page.tsx",
+      "path": "/login"
+    },
+    {
+      "file": "src/app/obx/badge/page.tsx",
+      "path": "/obx/badge"
+    },
+    {
+      "file": "src/app/obx/page.tsx",
+      "path": "/obx"
+    },
+    {
+      "file": "src/app/obx/trail/page.tsx",
+      "path": "/obx/trail"
+    },
+    {
+      "file": "src/app/page.tsx",
+      "path": "/"
+    }
+  ],
+  "handlers": [
+    {
+      "file": "src/app/api/admin/intern-access/[id]/route.ts",
+      "path": "/api/admin/intern-access/[id]",
+      "methods": [
+        "PATCH"
+      ]
+    },
+    {
+      "file": "src/app/api/auth/board-login/route.ts",
+      "path": "/api/auth/board-login",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/documents/[id]/access/route.ts",
+      "path": "/api/documents/[id]/access",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/api/intern/password-change/route.ts",
+      "path": "/api/intern/password-change",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/answer/route.ts",
+      "path": "/api/obx/answer",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/consent/route.ts",
+      "path": "/api/obx/consent",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/lookup/route.ts",
+      "path": "/api/obx/lookup",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/me/route.ts",
+      "path": "/api/obx/me",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/request-link/route.ts",
+      "path": "/api/obx/request-link",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/session/route.ts",
+      "path": "/api/obx/session",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/sign/route.ts",
+      "path": "/api/obx/sign",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/signout/route.ts",
+      "path": "/api/obx/signout",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/staff-session/route.ts",
+      "path": "/api/obx/staff-session",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/stop/[stopKey]/complete/route.ts",
+      "path": "/api/obx/stop/[stopKey]/complete",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/obx/stop5/route.ts",
+      "path": "/api/obx/stop5",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/onboarding/export/route.ts",
+      "path": "/api/onboarding/export",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/api/onboarding/reset/route.ts",
+      "path": "/api/onboarding/reset",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/onboarding/roster/route.ts",
+      "path": "/api/onboarding/roster",
+      "methods": [
+        "GET",
+        "POST",
+        "PATCH"
+      ]
+    },
+    {
+      "file": "src/app/api/push/dispatch/route.ts",
+      "path": "/api/push/dispatch",
+      "methods": [
+        "POST",
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/api/push/public-key/route.ts",
+      "path": "/api/push/public-key",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/api/push/subscriptions/route.ts",
+      "path": "/api/push/subscriptions",
+      "methods": [
+        "GET",
+        "POST",
+        "DELETE"
+      ]
+    },
+    {
+      "file": "src/app/api/push/test/route.ts",
+      "path": "/api/push/test",
+      "methods": [
+        "POST"
+      ]
+    },
+    {
+      "file": "src/app/api/tasks/[taskId]/attachments/[attachmentId]/access/route.ts",
+      "path": "/api/tasks/[taskId]/attachments/[attachmentId]/access",
+      "methods": [
+        "GET"
+      ]
+    },
+    {
+      "file": "src/app/auth/callback/route.ts",
+      "path": "/auth/callback",
+      "methods": [
+        "GET"
+      ]
+    }
+  ],
+  "migrations": [
+    "20260811000000_udada_hub.sql",
+    "20260811000001_align_activity_log.sql",
+    "20260811000002_recoverable_content_deletion.sql",
+    "20260822203257_phase_1_foundations.sql",
+    "20260822203901_phase_2_close_workflow_loops.sql",
+    "20260822204337_phase_3_depth_and_compliance.sql",
+    "20260823000000_profile_identity_and_attribution.sql",
+    "20260823023433_fix_document_storage_read_policy.sql",
+    "20260901203747_hub_class_scheduling.sql",
+    "20260901203749_learner_attendance.sql",
+    "20260901203752_hub_operations_depth.sql",
+    "20260902050557_restrict_handle_new_user_execute.sql",
+    "20260922170751_restrict_document_visibility.sql",
+    "20260922171213_add_board_advisor_role.sql",
+    "20260922171215_me_board_advisory.sql",
+    "20261015120000_intern_access.sql",
+    "20261017070238_obx_roster_and_auth_attempts.sql",
+    "20261017070239_obx_progress_results_and_answers.sql",
+    "20261017070240_obx_management_read_policies.sql",
+    "20261020181200_allow_single_character_contributor_tags.sql",
+    "20261020230000_task_attachments.sql",
+    "20261021000000_task_completion_submissions.sql",
+    "20261024122253_intern_access_start_date.sql",
+    "20261024145000_obx_volunteer_phone_and_random_numbers.sql",
+    "20261026090000_obx_open_registration.sql",
+    "20261026103300_obx_staffhub_identity_and_flexible_registration.sql",
+    "20261026105800_obx_legal_consent.sql",
+    "20261026115500_obx_profile_link_schema.sql",
+    "20261026140000_document_individual_assignments.sql",
+    "20261026160000_staffhub_push_notifications.sql",
+    "20261028110000_intern_manual_access_and_password_deadline.sql",
+    "20261116130000_in_app_chat.sql",
+    "20261116140000_chat_message_notifications.sql",
+    "20261116150000_amina_chat_access.sql",
+    "20261116160000_board_advisory_chat_access.sql",
+    "20261117112900_team_chat.sql",
+    "20261117120000_chat_message_attachments.sql",
+    "20261117130000_founder_chat_access.sql",
+    "20261120100000_intern_chat_access.sql",
+    "20261128110000_document_access_requests.sql",
+    "20261128120000_notification_resource_deep_links.sql",
+    "20261209140433_hub_teaching_programmes.sql",
+    "20261209140436_hub_enrolment_workflow.sql",
+    "20261209140438_hub_teaching_rotation.sql"
+  ]
+}

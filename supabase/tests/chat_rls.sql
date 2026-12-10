@@ -2,19 +2,19 @@
 -- Run after all migrations in a disposable local Supabase database.
 begin;
 
-insert into auth.users(id,email,raw_user_meta_data) values
- ('81000000-0000-4000-8000-000000000001','manager-a@example.invalid','{"full_name":"Manager A","role":"manager"}'),
- ('81000000-0000-4000-8000-000000000002','manager-b@example.invalid','{"full_name":"Manager B","role":"manager"}'),
- ('81000000-0000-4000-8000-000000000003','volunteer-a@example.invalid','{"full_name":"Volunteer A","role":"volunteer"}'),
- ('81000000-0000-4000-8000-000000000004','volunteer-b@example.invalid','{"full_name":"Volunteer B","role":"volunteer_senior"}'),
- ('81000000-0000-4000-8000-000000000005','intern-a@example.invalid','{"full_name":"Intern A","role":"intern"}'),
- ('81000000-0000-4000-8000-000000000006','intern-b@example.invalid','{"full_name":"Intern B","role":"intern"}'),
- ('81000000-0000-4000-8000-000000000007','admin-a@example.invalid','{"full_name":"Admin A","role":"admin"}'),
- ('81000000-0000-4000-8000-000000000008','dpo-a@example.invalid','{"full_name":"DPO A","role":"dpo"}'),
- ('81000000-0000-4000-8000-000000000009','board-a@example.invalid','{"full_name":"Board A","role":"board_advisor"}'),
- ('81000000-0000-4000-8000-000000000010','nkateregga003@gmail.com','{"full_name":"Naira Kateregga","role":"admin"}'),
- ('81000000-0000-4000-8000-000000000011','aminayarmah@gmail.com','{"full_name":"Amina Yarmah","role":"dpo"}'),
- ('81000000-0000-4000-8000-000000000012','shared-volunteer@example.invalid','{"full_name":"Volunteers","role":"volunteer"}');
+insert into auth.users(id,email,raw_user_meta_data,raw_app_meta_data) values
+ ('81000000-0000-4000-8000-000000000001','manager-a@example.invalid','{"full_name":"Manager A","role":"manager"}','{"staffhub_role":"manager"}'),
+ ('81000000-0000-4000-8000-000000000002','manager-b@example.invalid','{"full_name":"Manager B","role":"manager"}','{"staffhub_role":"manager"}'),
+ ('81000000-0000-4000-8000-000000000003','volunteer-a@example.invalid','{"full_name":"Volunteer A","role":"volunteer"}','{"staffhub_role":"volunteer"}'),
+ ('81000000-0000-4000-8000-000000000004','volunteer-b@example.invalid','{"full_name":"Volunteer B","role":"volunteer_senior"}','{"staffhub_role":"volunteer_senior"}'),
+ ('81000000-0000-4000-8000-000000000005','intern-a@example.invalid','{"full_name":"Intern A","role":"intern"}','{"staffhub_role":"intern"}'),
+ ('81000000-0000-4000-8000-000000000006','intern-b@example.invalid','{"full_name":"Intern B","role":"intern"}','{"staffhub_role":"intern"}'),
+ ('81000000-0000-4000-8000-000000000007','admin-a@example.invalid','{"full_name":"Admin A","role":"admin"}','{"staffhub_role":"admin"}'),
+ ('81000000-0000-4000-8000-000000000008','dpo-a@example.invalid','{"full_name":"DPO A","role":"dpo"}','{"staffhub_role":"dpo"}'),
+ ('81000000-0000-4000-8000-000000000009','board-a@example.invalid','{"full_name":"Board A","role":"board_advisor"}','{"staffhub_role":"board_advisor"}'),
+ ('81000000-0000-4000-8000-000000000010','nkateregga003@gmail.com','{"full_name":"Naira Kateregga","role":"admin"}','{"staffhub_role":"admin"}'),
+ ('81000000-0000-4000-8000-000000000011','aminayarmah@gmail.com','{"full_name":"Amina Yarmah","role":"dpo"}','{"staffhub_role":"dpo"}'),
+ ('81000000-0000-4000-8000-000000000012','shared-volunteer@example.invalid','{"full_name":"Volunteers","role":"volunteer"}','{"staffhub_role":"volunteer"}');
 update public.profiles set intern_access_enabled=true, access_starts_on=(now() at time zone 'Africa/Nairobi')::date,
   access_expires_at=now()+interval '30 days', must_change_password=false
 where role='intern';

@@ -5,7 +5,7 @@ import { writeFileSync } from 'node:fs'
 const args=['-X','-q','-t','-A','-w','-h','127.0.0.1','-p','55439','-U','postgres','-d','nk_hub_review','-v','ON_ERROR_STOP=1']
 const actor=randomUUID()
 const run=input=>{const r=spawnSync('psql',args,{input,encoding:'utf8'});if(r.status!==0)throw new Error(r.stderr);return r.stdout.trim().split('\n').at(-1)}
-run(`insert into auth.users(id,email,raw_user_meta_data) values('${actor}','${actor}@example.invalid','{"full_name":"Concurrency QA","role":"manager"}');`)
+run(`insert into auth.users(id,email,raw_user_meta_data,raw_app_meta_data) values('${actor}','${actor}@example.invalid','{"full_name":"Concurrency QA","role":"manager"}','{"staffhub_role":"manager"}');`)
 const prefix=`begin;set local role authenticated;select set_config('request.jwt.claim.sub','${actor}',true);`
 const cls=JSON.parse(run(`${prefix}select to_json(public.create_hub_class(jsonb_build_object('programme_id',(select id from public.hub_programmes where code='ENTRY'),'name','Concurrency ${actor}','start_date','2027-01-04','meeting_days',jsonb_build_array(1,2,4),'start_time','09:00','end_time','11:00','capacity',1)));commit;`))
 run(`${prefix}update public.hub_classes set status='open_for_enrolment' where id='${cls}';commit;`)
