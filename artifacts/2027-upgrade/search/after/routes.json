@@ -1,0 +1,1878 @@
+{
+  "evidence": "Synthetic HTTP visual fixture only; not Auth/RLS acceptance",
+  "phase": "after",
+  "results": [
+    {
+      "role": "admin",
+      "template": "/",
+      "width": 390,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/",
+      "width": 768,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/",
+      "width": 1280,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-ended",
+      "width": 390,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-ended",
+      "width": 768,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-ended",
+      "width": 1280,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-not-started",
+      "width": 390,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-not-started",
+      "width": 768,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/access-not-started",
+      "width": 1280,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/change-password",
+      "width": 390,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/change-password",
+      "width": 768,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/change-password",
+      "width": 1280,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard",
+      "width": 390,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard",
+      "width": 768,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard",
+      "width": 1280,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/activity-log",
+      "width": 390,
+      "actualPath": "/dashboard/activity-log",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/activity-log",
+      "width": 768,
+      "actualPath": "/dashboard/activity-log",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/activity-log",
+      "width": 1280,
+      "actualPath": "/dashboard/activity-log",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/advanced",
+      "width": 390,
+      "actualPath": "/dashboard/advanced",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/advanced",
+      "width": 768,
+      "actualPath": "/dashboard/advanced",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/advanced",
+      "width": 1280,
+      "actualPath": "/dashboard/advanced",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/analytics",
+      "width": 390,
+      "actualPath": "/dashboard/analytics",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/analytics",
+      "width": 768,
+      "actualPath": "/dashboard/analytics",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/analytics",
+      "width": 1280,
+      "actualPath": "/dashboard/analytics",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/announcements",
+      "width": 390,
+      "actualPath": "/dashboard/announcements",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/announcements",
+      "width": 768,
+      "actualPath": "/dashboard/announcements",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/announcements",
+      "width": 1280,
+      "actualPath": "/dashboard/announcements",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/chat",
+      "width": 390,
+      "actualPath": "/dashboard/chat",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/chat",
+      "width": 768,
+      "actualPath": "/dashboard/chat",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/chat",
+      "width": 1280,
+      "actualPath": "/dashboard/chat",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 390,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 768,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 1280,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 390,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 768,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 1280,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/documents",
+      "width": 390,
+      "actualPath": "/dashboard/documents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/documents",
+      "width": 768,
+      "actualPath": "/dashboard/documents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/documents",
+      "width": 1280,
+      "actualPath": "/dashboard/documents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/incidents",
+      "width": 390,
+      "actualPath": "/dashboard/dpo/incidents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/incidents",
+      "width": 768,
+      "actualPath": "/dashboard/dpo/incidents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/incidents",
+      "width": 1280,
+      "actualPath": "/dashboard/dpo/incidents",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/register",
+      "width": 390,
+      "actualPath": "/dashboard/dpo/register",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/register",
+      "width": 768,
+      "actualPath": "/dashboard/dpo/register",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/register",
+      "width": 1280,
+      "actualPath": "/dashboard/dpo/register",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/requests",
+      "width": 390,
+      "actualPath": "/dashboard/dpo/requests",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/requests",
+      "width": 768,
+      "actualPath": "/dashboard/dpo/requests",
+      "errors": [],
+      "overflow": true
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/dpo/requests",
+      "width": 1280,
+      "actualPath": "/dashboard/dpo/requests",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/hub",
+      "width": 390,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/hub",
+      "width": 768,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/hub",
+      "width": 1280,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners",
+      "width": 390,
+      "actualPath": "/dashboard/learners",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners",
+      "width": 768,
+      "actualPath": "/dashboard/learners",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners",
+      "width": 1280,
+      "actualPath": "/dashboard/learners",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners/completions",
+      "width": 390,
+      "actualPath": "/dashboard/learners/completions",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners/completions",
+      "width": 768,
+      "actualPath": "/dashboard/learners/completions",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/learners/completions",
+      "width": 1280,
+      "actualPath": "/dashboard/learners/completions",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me",
+      "width": 390,
+      "actualPath": "/dashboard/me",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me",
+      "width": 768,
+      "actualPath": "/dashboard/me",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me",
+      "width": 1280,
+      "actualPath": "/dashboard/me",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 390,
+      "actualPath": "/dashboard/me/documents/97000000-0000-4000-8000-000000000016",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 768,
+      "actualPath": "/dashboard/me/documents/97000000-0000-4000-8000-000000000016",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 1280,
+      "actualPath": "/dashboard/me/documents/97000000-0000-4000-8000-000000000016",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/findings",
+      "width": 390,
+      "actualPath": "/dashboard/me/findings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/findings",
+      "width": 768,
+      "actualPath": "/dashboard/me/findings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/findings",
+      "width": 1280,
+      "actualPath": "/dashboard/me/findings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs",
+      "width": 390,
+      "actualPath": "/dashboard/me/programs",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs",
+      "width": 768,
+      "actualPath": "/dashboard/me/programs",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs",
+      "width": 1280,
+      "actualPath": "/dashboard/me/programs",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 390,
+      "actualPath": "/dashboard/me/programs/97000000-0000-4000-8000-000000000015",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 768,
+      "actualPath": "/dashboard/me/programs/97000000-0000-4000-8000-000000000015",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 1280,
+      "actualPath": "/dashboard/me/programs/97000000-0000-4000-8000-000000000015",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/reports",
+      "width": 390,
+      "actualPath": "/dashboard/me/reports",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/reports",
+      "width": 768,
+      "actualPath": "/dashboard/me/reports",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/reports",
+      "width": 1280,
+      "actualPath": "/dashboard/me/reports",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/risks",
+      "width": 390,
+      "actualPath": "/dashboard/me/risks",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/risks",
+      "width": 768,
+      "actualPath": "/dashboard/me/risks",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/me/risks",
+      "width": 1280,
+      "actualPath": "/dashboard/me/risks",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/meetings",
+      "width": 390,
+      "actualPath": "/dashboard/meetings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/meetings",
+      "width": 768,
+      "actualPath": "/dashboard/meetings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/meetings",
+      "width": 1280,
+      "actualPath": "/dashboard/meetings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/onboarding",
+      "width": 390,
+      "actualPath": "/dashboard/onboarding",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/onboarding",
+      "width": 768,
+      "actualPath": "/dashboard/onboarding",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/onboarding",
+      "width": 1280,
+      "actualPath": "/dashboard/onboarding",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/settings",
+      "width": 390,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/settings",
+      "width": 768,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/settings",
+      "width": 1280,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/team",
+      "width": 390,
+      "actualPath": "/dashboard/team",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/team",
+      "width": 768,
+      "actualPath": "/dashboard/team",
+      "errors": [],
+      "overflow": true
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/team",
+      "width": 1280,
+      "actualPath": "/dashboard/team",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-hours",
+      "width": 390,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-hours",
+      "width": 768,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-hours",
+      "width": 1280,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-profile",
+      "width": 390,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-profile",
+      "width": 768,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteer-profile",
+      "width": 1280,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteers",
+      "width": 390,
+      "actualPath": "/dashboard/volunteers",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteers",
+      "width": 768,
+      "actualPath": "/dashboard/volunteers",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/volunteers",
+      "width": 1280,
+      "actualPath": "/dashboard/volunteers",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/workspace",
+      "width": 390,
+      "actualPath": "/dashboard/workspace",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/workspace",
+      "width": 768,
+      "actualPath": "/dashboard/workspace",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/dashboard/workspace",
+      "width": 1280,
+      "actualPath": "/dashboard/workspace",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/login",
+      "width": 390,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/login",
+      "width": 768,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/login",
+      "width": 1280,
+      "actualPath": "/dashboard",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx",
+      "width": 390,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx",
+      "width": 768,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx",
+      "width": 1280,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/badge",
+      "width": 390,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/badge",
+      "width": 768,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/badge",
+      "width": 1280,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/trail",
+      "width": 390,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/trail",
+      "width": 768,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "admin",
+      "template": "/obx/trail",
+      "width": 1280,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-ended",
+      "width": 390,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-ended",
+      "width": 768,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-ended",
+      "width": 1280,
+      "actualPath": "/access-ended",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-not-started",
+      "width": 390,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-not-started",
+      "width": 768,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/access-not-started",
+      "width": 1280,
+      "actualPath": "/access-not-started",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/change-password",
+      "width": 390,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/change-password",
+      "width": 768,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/change-password",
+      "width": 1280,
+      "actualPath": "/change-password",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/activity-log",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/activity-log",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/activity-log",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/advanced",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/advanced",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/advanced",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/analytics",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/analytics",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/analytics",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/announcements",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/announcements",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/announcements",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/chat",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/chat",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/chat",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 390,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 768,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]",
+      "width": 1280,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000010",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 390,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 768,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/classes/[sessionId]/attendance",
+      "width": 1280,
+      "actualPath": "/dashboard/classes/97000000-0000-4000-8000-000000000011/attendance",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/documents",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/documents",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/documents",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/incidents",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/incidents",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/incidents",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/register",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/register",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/register",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/requests",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/requests",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/dpo/requests",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/hub",
+      "width": 390,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/hub",
+      "width": 768,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/hub",
+      "width": 1280,
+      "actualPath": "/dashboard/hub",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners/completions",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners/completions",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/learners/completions",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/documents/[id]",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/findings",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/findings",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/findings",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/programs/[id]",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/reports",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/reports",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/reports",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/risks",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/risks",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/me/risks",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/meetings",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/meetings",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/meetings",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/onboarding",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/onboarding",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/onboarding",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/settings",
+      "width": 390,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/settings",
+      "width": 768,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/settings",
+      "width": 1280,
+      "actualPath": "/dashboard/settings",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/team",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/team",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/team",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-hours",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-hours",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-hours",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-profile",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-profile",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteer-profile",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteers",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteers",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/volunteers",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/workspace",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/workspace",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/dashboard/workspace",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/login",
+      "width": 390,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/login",
+      "width": 768,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/login",
+      "width": 1280,
+      "actualPath": "/dashboard/classes",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx",
+      "width": 390,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx",
+      "width": 768,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx",
+      "width": 1280,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/badge",
+      "width": 390,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/badge",
+      "width": 768,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/badge",
+      "width": 1280,
+      "actualPath": "/obx/badge",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/trail",
+      "width": 390,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/trail",
+      "width": 768,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "role": "volunteer",
+      "template": "/obx/trail",
+      "width": 1280,
+      "actualPath": "/obx",
+      "errors": [],
+      "overflow": false
+    }
+  ]
+}

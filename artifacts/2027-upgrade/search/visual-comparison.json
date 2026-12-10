@@ -1,0 +1,4346 @@
+{
+  "before": 234,
+  "after": 234,
+  "routeChanges": [],
+  "newHorizontalOverflows": [],
+  "preExistingOverflows": [
+    [
+      "admin",
+      "/dashboard/dpo/requests",
+      768
+    ],
+    [
+      "admin",
+      "/dashboard/team",
+      768
+    ]
+  ],
+  "unchangedImages": 36,
+  "nonShellDifferences": [
+    {
+      "file": "admin-_obx-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_trail-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    }
+  ],
+  "images": [
+    {
+      "file": "admin-_-390.png",
+      "beforeSize": [
+        390,
+        3345
+      ],
+      "afterSize": [
+        390,
+        3345
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_-768.png",
+      "beforeSize": [
+        768,
+        2916
+      ],
+      "afterSize": [
+        768,
+        2936
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2903
+      ],
+      "changedPixelsInSharedArea": 468028,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_-1280.png",
+      "beforeSize": [
+        1280,
+        2205
+      ],
+      "afterSize": [
+        1280,
+        2209
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2176
+      ],
+      "changedPixelsInSharedArea": 273438,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_access-ended-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_access-ended-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_access-ended-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_access-not-started-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_access-not-started-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_access-not-started-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_change-password-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_change-password-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_change-password-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_dashboard-390.png",
+      "beforeSize": [
+        390,
+        3345
+      ],
+      "afterSize": [
+        390,
+        3345
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard-768.png",
+      "beforeSize": [
+        768,
+        2916
+      ],
+      "afterSize": [
+        768,
+        2936
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2903
+      ],
+      "changedPixelsInSharedArea": 467281,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard-1280.png",
+      "beforeSize": [
+        1280,
+        2205
+      ],
+      "afterSize": [
+        1280,
+        2209
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2176
+      ],
+      "changedPixelsInSharedArea": 278061,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_activity-log-390.png",
+      "beforeSize": [
+        390,
+        914
+      ],
+      "afterSize": [
+        390,
+        914
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_activity-log-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        700
+      ],
+      "changedPixelsInSharedArea": 93062,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_activity-log-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        600
+      ],
+      "changedPixelsInSharedArea": 64921,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_advanced-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_advanced-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        539
+      ],
+      "changedPixelsInSharedArea": 71371,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_advanced-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        459
+      ],
+      "changedPixelsInSharedArea": 44843,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_analytics-390.png",
+      "beforeSize": [
+        390,
+        1941
+      ],
+      "afterSize": [
+        390,
+        1941
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_analytics-768.png",
+      "beforeSize": [
+        768,
+        1253
+      ],
+      "afterSize": [
+        768,
+        1273
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1240
+      ],
+      "changedPixelsInSharedArea": 208804,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_analytics-1280.png",
+      "beforeSize": [
+        1280,
+        1043
+      ],
+      "afterSize": [
+        1280,
+        1047
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1014
+      ],
+      "changedPixelsInSharedArea": 117237,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_announcements-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_announcements-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        677
+      ],
+      "changedPixelsInSharedArea": 73939,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_announcements-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        641
+      ],
+      "changedPixelsInSharedArea": 43285,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_chat-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_chat-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        780
+      ],
+      "changedPixelsInSharedArea": 49438,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_chat-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        764
+      ],
+      "changedPixelsInSharedArea": 33823,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        661
+      ],
+      "changedPixelsInSharedArea": 76950,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        553
+      ],
+      "changedPixelsInSharedArea": 49888,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId-390.png",
+      "beforeSize": [
+        390,
+        2048
+      ],
+      "afterSize": [
+        390,
+        2048
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId-768.png",
+      "beforeSize": [
+        768,
+        2056
+      ],
+      "afterSize": [
+        768,
+        2076
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2043
+      ],
+      "changedPixelsInSharedArea": 266439,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId-1280.png",
+      "beforeSize": [
+        1280,
+        2008
+      ],
+      "afterSize": [
+        1280,
+        2012
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1979
+      ],
+      "changedPixelsInSharedArea": 188264,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId_attendance-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId_attendance-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        763
+      ],
+      "changedPixelsInSharedArea": 118083,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_classes_sessionId_attendance-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        683
+      ],
+      "changedPixelsInSharedArea": 73396,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_documents-390.png",
+      "beforeSize": [
+        390,
+        1305
+      ],
+      "afterSize": [
+        390,
+        1305
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_documents-768.png",
+      "beforeSize": [
+        768,
+        1265
+      ],
+      "afterSize": [
+        768,
+        1285
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1252
+      ],
+      "changedPixelsInSharedArea": 168779,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_documents-1280.png",
+      "beforeSize": [
+        1280,
+        1192
+      ],
+      "afterSize": [
+        1280,
+        1196
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1163
+      ],
+      "changedPixelsInSharedArea": 114361,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_incidents-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        399
+      ],
+      "changedPixelsInSharedArea": 2074,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_incidents-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        563
+      ],
+      "changedPixelsInSharedArea": 66820,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_incidents-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        547
+      ],
+      "changedPixelsInSharedArea": 50308,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_register-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_register-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        606
+      ],
+      "changedPixelsInSharedArea": 90730,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_register-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        549
+      ],
+      "changedPixelsInSharedArea": 62118,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_requests-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_requests-768.png",
+      "beforeSize": [
+        925,
+        900
+      ],
+      "afterSize": [
+        925,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        925,
+        445
+      ],
+      "changedPixelsInSharedArea": 80360,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_dpo_requests-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        357
+      ],
+      "changedPixelsInSharedArea": 44902,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_hub-390.png",
+      "beforeSize": [
+        390,
+        2164
+      ],
+      "afterSize": [
+        390,
+        2164
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_hub-768.png",
+      "beforeSize": [
+        768,
+        1824
+      ],
+      "afterSize": [
+        768,
+        1844
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1792
+      ],
+      "changedPixelsInSharedArea": 248609,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_hub-1280.png",
+      "beforeSize": [
+        1280,
+        1392
+      ],
+      "afterSize": [
+        1280,
+        1396
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1344
+      ],
+      "changedPixelsInSharedArea": 156866,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners-390.png",
+      "beforeSize": [
+        390,
+        1494
+      ],
+      "afterSize": [
+        390,
+        1494
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners-768.png",
+      "beforeSize": [
+        768,
+        1321
+      ],
+      "afterSize": [
+        768,
+        1341
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1308
+      ],
+      "changedPixelsInSharedArea": 144867,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners-1280.png",
+      "beforeSize": [
+        1280,
+        1153
+      ],
+      "afterSize": [
+        1280,
+        1157
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1124
+      ],
+      "changedPixelsInSharedArea": 92412,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners_completions-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners_completions-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        449
+      ],
+      "changedPixelsInSharedArea": 74260,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_learners_completions-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        409
+      ],
+      "changedPixelsInSharedArea": 41664,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me-390.png",
+      "beforeSize": [
+        390,
+        1761
+      ],
+      "afterSize": [
+        390,
+        1761
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me-768.png",
+      "beforeSize": [
+        768,
+        1322
+      ],
+      "afterSize": [
+        768,
+        1342
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1306
+      ],
+      "changedPixelsInSharedArea": 180284,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me-1280.png",
+      "beforeSize": [
+        1280,
+        1098
+      ],
+      "afterSize": [
+        1280,
+        1102
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1066
+      ],
+      "changedPixelsInSharedArea": 101579,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_documents_id-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_documents_id-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_documents_id-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_findings-390.png",
+      "beforeSize": [
+        390,
+        1574
+      ],
+      "afterSize": [
+        390,
+        1574
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_findings-768.png",
+      "beforeSize": [
+        768,
+        1104
+      ],
+      "afterSize": [
+        768,
+        1124
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1059
+      ],
+      "changedPixelsInSharedArea": 108999,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_findings-1280.png",
+      "beforeSize": [
+        1280,
+        1034
+      ],
+      "afterSize": [
+        1280,
+        1038
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        973
+      ],
+      "changedPixelsInSharedArea": 85449,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs-390.png",
+      "beforeSize": [
+        390,
+        1304
+      ],
+      "afterSize": [
+        390,
+        1304
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs-768.png",
+      "beforeSize": [
+        768,
+        1048
+      ],
+      "afterSize": [
+        768,
+        1068
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1032
+      ],
+      "changedPixelsInSharedArea": 119503,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs-1280.png",
+      "beforeSize": [
+        1280,
+        922
+      ],
+      "afterSize": [
+        1280,
+        926
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        890
+      ],
+      "changedPixelsInSharedArea": 82617,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs_id-390.png",
+      "beforeSize": [
+        390,
+        3182
+      ],
+      "afterSize": [
+        390,
+        3182
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs_id-768.png",
+      "beforeSize": [
+        768,
+        2262
+      ],
+      "afterSize": [
+        768,
+        2282
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2249
+      ],
+      "changedPixelsInSharedArea": 290826,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_programs_id-1280.png",
+      "beforeSize": [
+        1280,
+        2136
+      ],
+      "afterSize": [
+        1280,
+        2140
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2107
+      ],
+      "changedPixelsInSharedArea": 193459,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_reports-390.png",
+      "beforeSize": [
+        390,
+        1101
+      ],
+      "afterSize": [
+        390,
+        1101
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_reports-768.png",
+      "beforeSize": [
+        768,
+        933
+      ],
+      "afterSize": [
+        768,
+        953
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        917
+      ],
+      "changedPixelsInSharedArea": 123308,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_reports-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        815
+      ],
+      "changedPixelsInSharedArea": 83008,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_risks-390.png",
+      "beforeSize": [
+        390,
+        1744
+      ],
+      "afterSize": [
+        390,
+        1744
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_risks-768.png",
+      "beforeSize": [
+        768,
+        1186
+      ],
+      "afterSize": [
+        768,
+        1206
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1141
+      ],
+      "changedPixelsInSharedArea": 111491,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_me_risks-1280.png",
+      "beforeSize": [
+        1280,
+        1140
+      ],
+      "afterSize": [
+        1280,
+        1144
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1079
+      ],
+      "changedPixelsInSharedArea": 87993,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_meetings-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_meetings-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        726
+      ],
+      "changedPixelsInSharedArea": 72997,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_meetings-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        710
+      ],
+      "changedPixelsInSharedArea": 44754,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_onboarding-390.png",
+      "beforeSize": [
+        390,
+        2203
+      ],
+      "afterSize": [
+        390,
+        2203
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_onboarding-768.png",
+      "beforeSize": [
+        768,
+        1795
+      ],
+      "afterSize": [
+        768,
+        1815
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1779
+      ],
+      "changedPixelsInSharedArea": 238278,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_onboarding-1280.png",
+      "beforeSize": [
+        1280,
+        1554
+      ],
+      "afterSize": [
+        1280,
+        1558
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1522
+      ],
+      "changedPixelsInSharedArea": 154711,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_settings-390.png",
+      "beforeSize": [
+        390,
+        1126
+      ],
+      "afterSize": [
+        390,
+        1126
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_settings-768.png",
+      "beforeSize": [
+        768,
+        910
+      ],
+      "afterSize": [
+        768,
+        930
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        897
+      ],
+      "changedPixelsInSharedArea": 89850,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_settings-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        835
+      ],
+      "changedPixelsInSharedArea": 61074,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_team-390.png",
+      "beforeSize": [
+        390,
+        1191
+      ],
+      "afterSize": [
+        390,
+        1191
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_team-768.png",
+      "beforeSize": [
+        778,
+        900
+      ],
+      "afterSize": [
+        778,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        778,
+        734
+      ],
+      "changedPixelsInSharedArea": 106564,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_team-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        698
+      ],
+      "changedPixelsInSharedArea": 68399,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-hours-390.png",
+      "beforeSize": [
+        390,
+        3419
+      ],
+      "afterSize": [
+        390,
+        3419
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-hours-768.png",
+      "beforeSize": [
+        768,
+        2990
+      ],
+      "afterSize": [
+        768,
+        3010
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2977
+      ],
+      "changedPixelsInSharedArea": 488544,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-hours-1280.png",
+      "beforeSize": [
+        1280,
+        2279
+      ],
+      "afterSize": [
+        1280,
+        2283
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2250
+      ],
+      "changedPixelsInSharedArea": 284687,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-profile-390.png",
+      "beforeSize": [
+        390,
+        3419
+      ],
+      "afterSize": [
+        390,
+        3419
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-profile-768.png",
+      "beforeSize": [
+        768,
+        2990
+      ],
+      "afterSize": [
+        768,
+        3010
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2977
+      ],
+      "changedPixelsInSharedArea": 490009,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteer-profile-1280.png",
+      "beforeSize": [
+        1280,
+        2279
+      ],
+      "afterSize": [
+        1280,
+        2283
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2250
+      ],
+      "changedPixelsInSharedArea": 286832,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteers-390.png",
+      "beforeSize": [
+        390,
+        1401
+      ],
+      "afterSize": [
+        390,
+        1401
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteers-768.png",
+      "beforeSize": [
+        768,
+        1116
+      ],
+      "afterSize": [
+        768,
+        1136
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1100
+      ],
+      "changedPixelsInSharedArea": 166912,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_volunteers-1280.png",
+      "beforeSize": [
+        1280,
+        996
+      ],
+      "afterSize": [
+        1280,
+        1000
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        964
+      ],
+      "changedPixelsInSharedArea": 107782,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_workspace-390.png",
+      "beforeSize": [
+        390,
+        1410
+      ],
+      "afterSize": [
+        390,
+        1410
+      ],
+      "differenceBounds": [
+        15,
+        16,
+        390,
+        1382
+      ],
+      "changedPixelsInSharedArea": 8327,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_workspace-768.png",
+      "beforeSize": [
+        768,
+        1183
+      ],
+      "afterSize": [
+        768,
+        1203
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1170
+      ],
+      "changedPixelsInSharedArea": 143782,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_dashboard_workspace-1280.png",
+      "beforeSize": [
+        1280,
+        904
+      ],
+      "afterSize": [
+        1280,
+        908
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        875
+      ],
+      "changedPixelsInSharedArea": 72675,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_login-390.png",
+      "beforeSize": [
+        390,
+        3345
+      ],
+      "afterSize": [
+        390,
+        3345
+      ],
+      "differenceBounds": [
+        132,
+        16,
+        200,
+        60
+      ],
+      "changedPixelsInSharedArea": 1979,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_login-768.png",
+      "beforeSize": [
+        768,
+        2916
+      ],
+      "afterSize": [
+        768,
+        2936
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        2903
+      ],
+      "changedPixelsInSharedArea": 468028,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_login-1280.png",
+      "beforeSize": [
+        1280,
+        2205
+      ],
+      "afterSize": [
+        1280,
+        2209
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        2176
+      ],
+      "changedPixelsInSharedArea": 273438,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "admin-_obx-390.png",
+      "beforeSize": [
+        390,
+        1694
+      ],
+      "afterSize": [
+        390,
+        1694
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx-1280.png",
+      "beforeSize": [
+        1280,
+        1066
+      ],
+      "afterSize": [
+        1280,
+        1066
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_badge-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_badge-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_badge-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_trail-390.png",
+      "beforeSize": [
+        390,
+        1694
+      ],
+      "afterSize": [
+        390,
+        1694
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_trail-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "admin-_obx_trail-1280.png",
+      "beforeSize": [
+        1280,
+        1066
+      ],
+      "afterSize": [
+        1280,
+        1066
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_access-ended-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_access-ended-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_access-ended-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_access-not-started-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_access-not-started-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_access-not-started-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_change-password-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_change-password-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_change-password-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_dashboard-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_activity-log-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_activity-log-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_activity-log-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_advanced-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_advanced-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_advanced-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_analytics-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_analytics-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_analytics-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_announcements-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_announcements-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_announcements-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_chat-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_chat-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_chat-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId-390.png",
+      "beforeSize": [
+        390,
+        1381
+      ],
+      "afterSize": [
+        390,
+        1381
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId-768.png",
+      "beforeSize": [
+        768,
+        1426
+      ],
+      "afterSize": [
+        768,
+        1430
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        1397
+      ],
+      "changedPixelsInSharedArea": 88544,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId-1280.png",
+      "beforeSize": [
+        1280,
+        1402
+      ],
+      "afterSize": [
+        1280,
+        1406
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        1373
+      ],
+      "changedPixelsInSharedArea": 159077,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId_attendance-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId_attendance-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        747
+      ],
+      "changedPixelsInSharedArea": 49106,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_classes_sessionId_attendance-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        683
+      ],
+      "changedPixelsInSharedArea": 81698,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_documents-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_documents-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_documents-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_incidents-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_incidents-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_incidents-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_register-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_register-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_register-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_requests-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_requests-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_dpo_requests-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_hub-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_hub-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        685
+      ],
+      "changedPixelsInSharedArea": 41611,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_hub-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        595
+      ],
+      "changedPixelsInSharedArea": 70534,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners_completions-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners_completions-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_learners_completions-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_documents_id-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_documents_id-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_documents_id-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_findings-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_findings-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_findings-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs_id-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs_id-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_programs_id-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_reports-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_reports-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_reports-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_risks-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_risks-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_me_risks-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_meetings-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_meetings-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_meetings-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_onboarding-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_onboarding-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_onboarding-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_settings-390.png",
+      "beforeSize": [
+        390,
+        1113
+      ],
+      "afterSize": [
+        390,
+        1113
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_settings-768.png",
+      "beforeSize": [
+        768,
+        910
+      ],
+      "afterSize": [
+        768,
+        914
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        881
+      ],
+      "changedPixelsInSharedArea": 47119,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_settings-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        835
+      ],
+      "changedPixelsInSharedArea": 69961,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_team-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_team-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 44109,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_team-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        28,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 71129,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-hours-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-hours-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-hours-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-profile-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-profile-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteer-profile-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteers-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteers-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_volunteers-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_workspace-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_workspace-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_dashboard_workspace-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_login-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": [
+        278,
+        10,
+        322,
+        54
+      ],
+      "changedPixelsInSharedArea": 1896,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_login-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        768,
+        793
+      ],
+      "changedPixelsInSharedArea": 43422,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_login-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": [
+        256,
+        16,
+        1280,
+        725
+      ],
+      "changedPixelsInSharedArea": 70442,
+      "expectedChange": "Search launcher and shared header spacing"
+    },
+    {
+      "file": "volunteer-_obx-390.png",
+      "beforeSize": [
+        390,
+        1694
+      ],
+      "afterSize": [
+        390,
+        1694
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx-1280.png",
+      "beforeSize": [
+        1280,
+        1066
+      ],
+      "afterSize": [
+        1280,
+        1066
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_badge-390.png",
+      "beforeSize": [
+        390,
+        900
+      ],
+      "afterSize": [
+        390,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_badge-768.png",
+      "beforeSize": [
+        768,
+        900
+      ],
+      "afterSize": [
+        768,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_badge-1280.png",
+      "beforeSize": [
+        1280,
+        900
+      ],
+      "afterSize": [
+        1280,
+        900
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_trail-390.png",
+      "beforeSize": [
+        390,
+        1694
+      ],
+      "afterSize": [
+        390,
+        1694
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_trail-768.png",
+      "beforeSize": [
+        768,
+        1182
+      ],
+      "afterSize": [
+        768,
+        1182
+      ],
+      "differenceBounds": [
+        407,
+        1033,
+        749,
+        1035
+      ],
+      "changedPixelsInSharedArea": 3,
+      "expectedChange": "None"
+    },
+    {
+      "file": "volunteer-_obx_trail-1280.png",
+      "beforeSize": [
+        1280,
+        1066
+      ],
+      "afterSize": [
+        1280,
+        1066
+      ],
+      "differenceBounds": null,
+      "changedPixelsInSharedArea": 0,
+      "expectedChange": "None"
+    }
+  ]
+}
