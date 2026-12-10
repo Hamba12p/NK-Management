@@ -2,8 +2,9 @@ import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 import GlobalSearch from '@/components/GlobalSearch'
 import NotificationCenter from '@/components/notifications/NotificationCenter'
+import type { SearchContext } from '@/lib/application-search'
 
-export default function DashboardTopbar({ profile }: { profile: { full_name?: string; role?: string; teaching_only?: boolean } | null }) {
+export default function DashboardTopbar({ profile }: { profile: (SearchContext & { full_name?: string }) | null }) {
   const firstName = profile?.full_name?.split(' ')[0] || 'Team member'
 
   return (
@@ -13,7 +14,7 @@ export default function DashboardTopbar({ profile }: { profile: { full_name?: st
         <p className="mt-1 hidden text-sm text-muted md:block">Good to see you, {firstName}.</p>
       </div>
       <div className="flex items-center gap-3">
-        {!profile?.teaching_only && <div className="hidden md:block"><GlobalSearch /></div>}
+        <GlobalSearch context={{ id: profile?.id, role: profile?.role, teaching_only: profile?.teaching_only, intern_team_directory_enabled: profile?.intern_team_directory_enabled }} />
         <NotificationCenter />
         {!profile?.teaching_only && <Link href="/dashboard/workspace" className="btn-primary hidden !min-h-0 !rounded-lg !px-3 !py-2 md:inline-flex">
           Open workspace <ArrowUpRight size={16} />
