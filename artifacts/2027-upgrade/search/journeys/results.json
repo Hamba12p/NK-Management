@@ -1,0 +1,28 @@
+[
+  {
+    "role": "admin",
+    "keyboard": "PASS",
+    "focusReturn": "PASS",
+    "mobile": "PASS",
+    "suggestions": "PASS",
+    "filters": "PASS",
+    "partialFailure": "PASS",
+    "offlineRecovery": "PASS",
+    "settingsDeepLink": "PASS",
+    "axe": [],
+    "errors": []
+  },
+  {
+    "role": "volunteer",
+    "keyboard": "PASS",
+    "focusReturn": "PASS",
+    "mobile": "PASS",
+    "suggestions": "PASS",
+    "filters": "role-restricted",
+    "partialFailure": null,
+    "offlineRecovery": null,
+    "settingsDeepLink": null,
+    "axe": [],
+    "errors": []
+  }
+]

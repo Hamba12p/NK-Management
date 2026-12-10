@@ -1,0 +1,15 @@
+{
+  "tables": [
+    "documents",
+    "workspace_docs",
+    "tasks",
+    "meetings",
+    "announcements"
+  ],
+  "limitPerTable": 5,
+  "minimumCharacters": 2,
+  "debounceMs": 250,
+  "sha256": "e70d991993b425ee542a17d10be836a65097d2dbc05780b7d8522c9fcd70b298",
+  "mobileHidden": true,
+  "knownFailure": "Any one provider error discards every provider result"
+}

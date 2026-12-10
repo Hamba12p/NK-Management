@@ -1,0 +1,56 @@
+{
+  "evidence": "Native PostgreSQL 18 + PostgREST 16.8, synthetic data/JWTs, local schema copy only",
+  "results": [
+    {
+      "role": "admin",
+      "sourceQueries": 26,
+      "result": "PASS"
+    },
+    {
+      "role": "manager",
+      "sourceQueries": 17,
+      "result": "PASS"
+    },
+    {
+      "role": "dpo",
+      "sourceQueries": 16,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer",
+      "sourceQueries": 3,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer_senior",
+      "sourceQueries": 3,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer_lead",
+      "sourceQueries": 3,
+      "result": "PASS"
+    },
+    {
+      "role": "volunteer_lead_representative",
+      "sourceQueries": 12,
+      "result": "PASS"
+    },
+    {
+      "role": "intern",
+      "sourceQueries": 10,
+      "result": "PASS"
+    },
+    {
+      "role": "board_advisor",
+      "sourceQueries": 15,
+      "result": "PASS"
+    },
+    {
+      "pagination": "1,005 records; final page returns 5",
+      "literalQueries": 4,
+      "documentCategoryAndOwner": "PASS"
+    }
+  ],
+  "httpErrors": []
+}

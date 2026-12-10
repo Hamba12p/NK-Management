@@ -1,0 +1,13 @@
+# Application search extension
+
+Scope: discover every existing page/module and its main tools, and search permitted records with useful categories and parameters. Preserve current role gates and database RLS. No hosted writes, new grants or schema changes. Screenshots remain mandatory before UI edits.
+
+Current search covers five record types and is hidden on mobile and in the teaching shell. Planned deliberate visual differences: one search launcher in both shells at every viewport; an accessible modal with a visible search label, category suggestions, scope/category selection, applicable status/date/ownership filters, grouped results, paging, and recoverable partial failures. Keep existing brand tokens. Ctrl/Cmd+K opens search; Escape closes and returns focus.
+
+Coverage has two layers: a maintained catalogue for routes and tools, plus bounded record providers. A route-coverage test must fail when a new page lacks either a searchable destination or a documented system-route exclusion. Dynamic detail pages are supplied by their parent record provider. Tools without a dedicated URL link to their containing module and say so rather than inventing a deep link.
+
+Use existing deep links for documents, workspace documents, tasks, meetings, announcements and chat rooms. Use actual class/session and M&E detail routes. Other records open their owning module. Filters are offered only for sources that support the relevant field. Search hints use local keyword matching, not an external AI service. Do not send search queries or records to telemetry or store them on the device.
+
+Search must not expose guardian contacts/consent, safeguarding notes, requester names, access-control metadata, audit payloads or private contact fields as global snippets. Read only display projections through the current user's Supabase client. Staff directory uses its existing restricted RPC. Restrict provider selection by current route/role context in addition to database RLS. A volunteer's search must not make the still-unimplemented equal-access upgrade happen implicitly.
+
+Baseline: capture all 39 page templates as synthetic admin and assigned volunteer at 390/768/1280, including redirects and role-denial outcomes. Fixture evidence is visual evidence only, not Auth/RLS acceptance. Characterise the original five-source search and existing deep links before replacement. Afterward run route/provider coverage, role contexts, query escaping, filter handling, pagination/partial-failure tests, real local Data API query checks, browser keyboard/mobile/network journeys, lint, type-check and build. Recapture the same route matrix and document intended differences.
