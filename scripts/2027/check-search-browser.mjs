@@ -28,6 +28,10 @@ try {
     await launcher.focus();await page.keyboard.press('Control+k')
     const dialog=page.getByRole('dialog',{name:'Search the Hub'})
     await dialog.waitFor()
+    const chooseOption=async(label,value)=>{
+      await dialog.getByRole('combobox',{name:label,exact:true}).click()
+      await page.getByRole('dialog',{name:`Choose ${label}`,exact:true}).locator(`[role="option"][data-value="${value}"]`).click()
+    }
     const input=dialog.getByLabel('Search words or record ID')
     assert(await input.evaluate(element=>element===document.activeElement))
     await input.fill('roll call')
@@ -41,10 +45,10 @@ try {
     if(role==='admin'){
       await input.fill('printer')
       await dialog.getByRole('button',{name:'Equipment',exact:true}).click()
-      assert.equal(await dialog.getByLabel('Category',{exact:true}).inputValue(),'equipment')
+      assert.equal(await dialog.getByRole('combobox',{name:'Category',exact:true}).getAttribute('data-value'),'equipment')
       await dialog.getByText('Refine equipment',{exact:true}).click()
       const request=page.waitForRequest(req=>new URL(req.url()).pathname==='/rest/v1/equipment'&&new URL(req.url()).searchParams.get('status')==='eq.working')
-      await dialog.getByLabel('Status',{exact:true}).selectOption('working');await request
+      await chooseOption('Status','working');await request
       await dialog.getByLabel('From date').fill('2027-02-10');await dialog.getByLabel('To date').fill('2027-02-01')
       await dialog.getByRole('alert').filter({hasText:'end date'}).waitFor()
       await dialog.getByRole('button',{name:'Reset search'}).click()
@@ -58,8 +62,10 @@ try {
       await dialog.getByRole('link',{name:/Synthetic handbook/}).waitFor()
       await dialog.getByRole('button',{name:'Reset search'}).click()
     }else{
-      const options=await dialog.getByLabel('Category',{exact:true}).locator('option').evaluateAll(options=>options.map(option=>option.value))
+      await dialog.getByRole('combobox',{name:'Category',exact:true}).click()
+      const options=await page.getByRole('option').evaluateAll(options=>options.map(option=>option.getAttribute('data-value')))
       for(const category of ['learners','requests','equipment','team'])assert(!options.includes(category))
+      await page.keyboard.press('Escape')
     }
     for(const width of [390,768,1280]){
       await page.setViewportSize({width,height:900})
