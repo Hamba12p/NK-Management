@@ -47,7 +47,7 @@ const getNavItems = (role?: string, teamDirectoryEnabled = false, teachingOnly =
     { href: '/dashboard/analytics', label: 'Analytics', icon: 'analytics' as const, adminOnly: true },
   ]
 
-  const meItems: NavItem[] = role === 'admin' || role === 'board_advisor'
+  const meItems: NavItem[] = role === 'admin'
     ? [{ href: '/dashboard/me', label: 'M&E & Board', icon: 'analytics', adminOnly: false }]
     : []
   if (role === 'intern') return [

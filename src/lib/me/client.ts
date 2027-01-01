@@ -23,7 +23,7 @@ export function useME<T>(query: (client: SupabaseClient) => Promise<T>) {
       const result = await supabase.from('profiles').select('id,full_name,role').eq('id', user.id).single()
       if (result.error) throw result.error
       setRole(result.data.role)
-      if (!canUseME(result.data.role)) { setData(null); throw new Error('M&E access is restricted to administrators and board advisors.') }
+      if (!canUseME(result.data.role)) { setData(null); throw new Error('M&E & Board is under renovation. Board Advisor access is temporarily disabled.') }
       setProfile(result.data)
       setData(await query(supabase))
     } catch (cause) { setError(errorMessage(cause)) }

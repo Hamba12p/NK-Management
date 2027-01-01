@@ -92,7 +92,7 @@ const roleLabels: Record<ProfileRole, string> = {
   manager: 'Manager',
   dpo: 'DPO',
   volunteer_lead: 'Volunteer Lead',
-  board_advisor: 'Board Advisor',
+  board_advisor: 'Board Advisor (Under renovation)',
   intern: 'Intern',
   volunteer_senior: 'Senior Volunteer',
   volunteer: 'Volunteer',
@@ -103,7 +103,7 @@ const roleDescriptions: Record<ProfileRole, string> = {
   manager: 'Can create meetings and post announcements',
   dpo: 'Manages data protection processing activities and requests',
   volunteer_lead: 'Coordinates volunteers and can view team activity',
-  board_advisor: 'Supports monitoring, evaluation and board reporting',
+  board_advisor: 'Under renovation - M&E and board reporting access is temporarily disabled',
   intern: 'Temporary documentation and monitoring support',
   volunteer_senior: 'Elevated volunteer with additional hour-tracking access',
   volunteer: 'Can view and download documents',
@@ -272,7 +272,7 @@ export default function TeamPage() {
                 <option value="admin">Admins</option>
                 <option value="manager">Managers</option>
                 <option value="dpo">DPOs</option>
-                <option value="board_advisor">Board Advisors</option>
+                <option value="board_advisor">Board Advisors (Under renovation)</option>
                 <option value="volunteer_lead">Volunteer Leads</option>
                 <option value="volunteer_senior">Senior Volunteers</option>
                 <option value="volunteer">Volunteers</option>

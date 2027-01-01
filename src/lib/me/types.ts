@@ -7,7 +7,7 @@ export type Risk = { id: string; program_id: string | null; finding_id: string |
 export type Action = { id: string; title: string; status: string; due_date: string | null; assignee_label: string | null; assignee_id: string | null; source_program_id: string | null; source_finding_id: string | null; source_risk_id: string | null; created_at: string }
 export type Evidence = { id: string; document_id: string; program_id: string | null; finding_id: string | null; risk_id: string | null; documents: { id: string; name: string } | null }
 export type BoardReport = { id: string; title: string; period_start: string; period_end: string; document_id: string | null; created_at: string }
-export const canUseME = (role: string) => role === 'admin' || role === 'board_advisor'
+export const canUseME = (role: string) => role === 'admin'
 export const today = () => new Date().toLocaleDateString('en-CA')
 export const isOverdue = (task: Pick<Action, 'status' | 'due_date'>, day = today()) => task.status !== 'done' && !!task.due_date && task.due_date < day
 export function latestMeasurements(rows: Measurement[], kpiId: string) {

@@ -4,10 +4,10 @@ export type SearchContext = { id?: string; role?: string; teaching_only?: boolea
 export type SearchFilters = { category: string; scope: 'all' | 'pages' | 'records'; status: string; facet: string; from: string; to: string; mine: boolean; sort: 'relevance' | 'name' | 'newest'; page: number }
 export const defaultSearchFilters: SearchFilters = { category: 'all', scope: 'all', status: '', facet: '', from: '', to: '', mine: false, sort: 'relevance', page: 0 }
 const staff = ['admin','manager','dpo','volunteer','volunteer_senior','volunteer_lead','intern','board_advisor']
+const oversight = ['admin']
 const teachers = ['admin','manager','volunteer','volunteer_senior','volunteer_lead']
 const managers = ['admin','manager']
 const compliance = ['admin','dpo']
-const oversight = ['admin','board_advisor']
 const volunteerRoles = ['volunteer','volunteer_senior','volunteer_lead']
 
 // Discovery is deliberately fail-closed. Route protection and RLS remain the
