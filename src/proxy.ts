@@ -9,6 +9,7 @@ import { canUseChat } from '@/lib/chat/access'
 
 export async function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname
+  if (pathname === '/api/document-feed') return NextResponse.next()
   const isDashboardPath = pathname === '/dashboard' || pathname.startsWith('/dashboard/')
   const isApiPath = pathname.startsWith('/api/')
   // The volunteer passport uses its own signed cookie and has no hub login.

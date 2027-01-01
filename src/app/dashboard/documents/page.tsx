@@ -85,6 +85,8 @@ export default function DocumentsPage() {
   const [currentUserId, setCurrentUserId] = useState('')
   const [createdByMe, setCreatedByMe] = useState(false)
   const [currentRole, setCurrentRole] = useState('')
+  const [agentLinkStatus, setAgentLinkStatus] = useState('')
+  const [manualAgentLink, setManualAgentLink] = useState('')
   const [assignees, setAssignees] = useState<StaffDirectoryEntry[]>([])
   const [assigneesLoaded, setAssigneesLoaded] = useState(false)
   const [selectedAssigneeIds, setSelectedAssigneeIds] = useState<string[]>([])
@@ -211,6 +213,29 @@ export default function DocumentsPage() {
     const url = new URL(window.location.href)
     url.searchParams.delete('document')
     router.replace(`${url.pathname}${url.search}${url.hash}`, { scroll: false })
+  }
+
+  async function copyAgentLink() {
+    setManualAgentLink('')
+    setAgentLinkStatus('Getting link…')
+    try {
+      const response = await fetch('/api/documents/agent-link', { method: 'POST' })
+      const result = await response.json()
+      if (!response.ok || !result.path) {
+        setAgentLinkStatus(result.error || 'Unable to get the agent link.')
+        return
+      }
+      const url = new URL(result.path, window.location.origin).href
+      try {
+        await navigator.clipboard.writeText(url)
+        setAgentLinkStatus('Agent link copied.')
+      } catch {
+        setManualAgentLink(url)
+        setAgentLinkStatus('Select and copy the link below.')
+      }
+    } catch {
+      setAgentLinkStatus('Unable to get the agent link. Please try again.')
+    }
   }
 
   async function handleUpload(e: React.ChangeEvent<HTMLInputElement>) {
@@ -365,6 +390,16 @@ export default function DocumentsPage() {
       <PageHeader title="Documents" description="Upload and access shared files" />
 
       {currentRole === 'admin' && <DocumentAccessRequests />}
+      {currentRole === 'admin' && <section className="card mb-6 p-4">
+        <h2 className="font-semibold">Live agent link</h2>
+        <p className="my-2 text-sm text-muted">Anyone with this link can download every current and future Hub document, including individually assigned files, without signing in.</p>
+        <button type="button" className="btn-primary" onClick={copyAgentLink}>Copy agent link</button>
+        <span className="ml-3 text-sm" role="status">{agentLinkStatus}</span>
+        {manualAgentLink && <div className="mt-3 flex gap-2">
+          <input aria-label="Private agent link" className="min-w-0 flex-1 rounded-lg border border-border bg-surface p-2 text-sm" readOnly value={manualAgentLink} onFocus={event => event.target.select()} />
+          <button type="button" onClick={() => { setManualAgentLink(''); setAgentLinkStatus('') }}>Hide link</button>
+        </div>}
+      </section>}
 
       {requestedChatDocumentId && documentsLoaded && currentUserId && !linkedChatDocument && (
         <section aria-labelledby="chat-document-access-title" className="card mb-6 border-accent/30 p-4 sm:p-6">
